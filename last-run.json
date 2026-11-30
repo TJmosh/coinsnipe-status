@@ -1,15 +1,26 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-11-29T01:33:29Z",
+  "updated_at": "2026-11-30T00:57:37Z",
   "last_run": {
-    "date": "2026-11-29",
-    "started_at": "2026-11-29T00:30:10Z",
-    "finished_at": "2026-11-29T01:33:28Z",
+    "date": "2026-11-30",
+    "started_at": "2026-11-30T00:30:10Z",
+    "finished_at": "2026-11-30T00:57:35Z",
     "status": "ok",
     "code_update_failed": false
   },
   "sources": [
+    {
+      "source": "alternative_me",
+      "label": "alternative.me Fear & Greed",
+      "status": "ok",
+      "coins_saved": 1,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 3221,
+      "hacks_list": null,
+      "unit": "series"
+    },
     {
       "source": "binance_derivatives",
       "label": "Binance funding and open interest",
@@ -18,7 +29,8 @@
       "coins_not_listed": 15,
       "coins_failed": 0,
       "rows_saved": 609,
-      "hacks_list": null
+      "hacks_list": null,
+      "unit": "coins"
     },
     {
       "source": "coingecko",
@@ -27,8 +39,9 @@
       "coins_saved": 100,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 36500,
-      "hacks_list": null
+      "rows_saved": 200,
+      "hacks_list": null,
+      "unit": "coins"
     },
     {
       "source": "defillama",
@@ -37,8 +50,9 @@
       "coins_saved": 82,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 374111,
-      "hacks_list": "free"
+      "rows_saved": 840,
+      "hacks_list": "free",
+      "unit": "coins"
     },
     {
       "source": "exchange_prices",
@@ -47,21 +61,49 @@
       "coins_saved": 99,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 463717,
-      "hacks_list": null
+      "rows_saved": 108156,
+      "hacks_list": null,
+      "unit": "coins"
+    },
+    {
+      "source": "fred",
+      "label": "FRED economy data (money supply, dollar, yields)",
+      "status": "ok",
+      "coins_saved": 4,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 20564,
+      "hacks_list": null,
+      "unit": "series"
     },
     {
       "source": "github",
       "label": "GitHub developer activity",
       "status": "ok",
-      "coins_saved": 85,
-      "coins_not_listed": 15,
+      "coins_saved": 79,
+      "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 7572,
-      "hacks_list": null
+      "rows_saved": 2857,
+      "hacks_list": null,
+      "unit": "coins"
+    },
+    {
+      "source": "yahoo",
+      "label": "Yahoo Finance (S&P 500, Nasdaq, VIX, gold)",
+      "status": "ok",
+      "coins_saved": 4,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 9966,
+      "hacks_list": null,
+      "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-11-30",
+      "status": "ok"
+    },
     {
       "date": "2026-11-29",
       "status": "ok"
