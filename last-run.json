@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-11-30T00:57:37Z",
+  "updated_at": "2026-12-01T00:48:06Z",
   "last_run": {
-    "date": "2026-11-30",
-    "started_at": "2026-11-30T00:30:10Z",
-    "finished_at": "2026-11-30T00:57:35Z",
+    "date": "2026-12-01",
+    "started_at": "2026-12-01T00:30:11Z",
+    "finished_at": "2026-12-01T00:48:04Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -17,7 +17,7 @@
       "coins_saved": 1,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 3221,
+      "rows_saved": 1,
       "hacks_list": null,
       "unit": "series"
     },
@@ -50,7 +50,7 @@
       "coins_saved": 82,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 840,
+      "rows_saved": 254,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -61,7 +61,7 @@
       "coins_saved": 99,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 108156,
+      "rows_saved": 251,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -72,7 +72,7 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 20564,
+      "rows_saved": 9,
       "hacks_list": null,
       "unit": "series"
     },
@@ -83,7 +83,7 @@
       "coins_saved": 79,
       "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 2857,
+      "rows_saved": 482,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -94,12 +94,16 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 9966,
+      "rows_saved": 3,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-01",
+      "status": "ok"
+    },
     {
       "date": "2026-11-30",
       "status": "ok"
