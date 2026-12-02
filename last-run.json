@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-01T00:48:06Z",
+  "updated_at": "2026-12-02T00:57:39Z",
   "last_run": {
-    "date": "2026-12-01",
-    "started_at": "2026-12-01T00:30:11Z",
-    "finished_at": "2026-12-01T00:48:04Z",
+    "date": "2026-12-02",
+    "started_at": "2026-12-02T00:30:11Z",
+    "finished_at": "2026-12-02T00:57:37Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -39,7 +39,7 @@
       "coins_saved": 100,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 200,
+      "rows_saved": 2284,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -50,7 +50,7 @@
       "coins_saved": 82,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 254,
+      "rows_saved": 54546,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -72,7 +72,7 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 9,
+      "rows_saved": 2,
       "hacks_list": null,
       "unit": "series"
     },
@@ -83,7 +83,18 @@
       "coins_saved": 79,
       "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 482,
+      "rows_saved": 390,
+      "hacks_list": null,
+      "unit": "coins"
+    },
+    {
+      "source": "inputs",
+      "label": "The model's inputs (worked out from the data above)",
+      "status": "ok",
+      "coins_saved": 112,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 5799649,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -94,12 +105,16 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 3,
+      "rows_saved": 4,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-02",
+      "status": "ok"
+    },
     {
       "date": "2026-12-01",
       "status": "ok"
