@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-04T00:55:32Z",
+  "updated_at": "2026-12-05T00:55:16Z",
   "last_run": {
-    "date": "2026-12-04",
-    "started_at": "2026-12-04T00:30:10Z",
-    "finished_at": "2026-12-04T00:55:30Z",
+    "date": "2026-12-05",
+    "started_at": "2026-12-05T00:30:10Z",
+    "finished_at": "2026-12-05T00:55:14Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -39,7 +39,7 @@
       "coins_saved": 100,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2269,
+      "rows_saved": 2258,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -50,8 +50,19 @@
       "coins_saved": 82,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 309,
+      "rows_saved": 307,
       "hacks_list": "free",
+      "unit": "coins"
+    },
+    {
+      "source": "engine",
+      "label": "The engine's daily dry run (reads, signals, the bundle)",
+      "status": "ok",
+      "coins_saved": 0,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 0,
+      "hacks_list": null,
       "unit": "coins"
     },
     {
@@ -94,7 +105,7 @@
       "coins_saved": 112,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 4645,
+      "rows_saved": 4689,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -111,6 +122,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-05",
+      "status": "ok"
+    },
     {
       "date": "2026-12-04",
       "status": "ok"
@@ -162,10 +177,6 @@
     {
       "date": "2026-11-22",
       "status": "ok"
-    },
-    {
-      "date": "2026-11-21",
-      "status": "skipped"
     }
   ]
 }
