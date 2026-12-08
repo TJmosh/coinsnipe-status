@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "For each coin and source, the first and last date the CoinSnipe data lab holds, how many days (months for GitHub) and how many days inside that span are missing (never filled in). Dates and counts only; no market numbers. Every number is in test until the forward test passes.",
- "updated_at": "2026-12-07T00:55:57Z",
+ "updated_at": "2026-12-08T00:56:18Z",
  "sources": [
   {
    "key": "exchange",
@@ -34,12 +34,12 @@
    "sources": {
     "exchange": {
      "first": "2017-01-01",
-     "last": "2026-12-06",
-     "days": 3627,
+     "last": "2026-12-07",
+     "days": 3628,
      "missing": 0,
      "series": [
-      "coinbase BTC-USD 2017-01-01 to 2026-12-06",
-      "binance-spot BTCUSDT 2017-08-17 to 2026-12-06"
+      "coinbase BTC-USD 2017-01-01 to 2026-12-07",
+      "binance-spot BTCUSDT 2017-08-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -49,8 +49,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -63,13 +63,13 @@
     },
     "defillama": {
      "first": "2021-03-20",
-     "last": "2026-12-07",
-     "days": 2089,
+     "last": "2026-12-08",
+     "days": 2090,
      "missing": 0,
      "series": [
-      "chain Bitcoin: fees 2011-01-31 to 2026-12-05",
-      "chain Bitcoin: revenue 2011-02-01 to 2026-12-05",
-      "chain Bitcoin: money locked 2021-03-20 to 2026-12-07"
+      "chain Bitcoin: fees 2011-01-31 to 2026-12-06",
+      "chain Bitcoin: revenue 2011-02-01 to 2026-12-06",
+      "chain Bitcoin: money locked 2021-03-20 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -79,12 +79,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -101,13 +101,13 @@
    "sources": {
     "exchange": {
      "first": "2017-01-01",
-     "last": "2026-12-06",
-     "days": 3627,
+     "last": "2026-12-07",
+     "days": 3628,
      "missing": 0,
      "series": [
-      "coinbase ETH-USD 2017-01-01 to 2026-12-06",
-      "binance-spot ETHBTC 2017-07-14 to 2026-12-06",
-      "binance-spot ETHUSDT 2017-08-17 to 2026-12-06"
+      "coinbase ETH-USD 2017-01-01 to 2026-12-07",
+      "binance-spot ETHBTC 2017-07-14 to 2026-12-07",
+      "binance-spot ETHUSDT 2017-08-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -117,8 +117,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -131,14 +131,14 @@
     },
     "defillama": {
      "first": "2017-09-27",
-     "last": "2026-12-07",
-     "days": 3359,
+     "last": "2026-12-08",
+     "days": 3360,
      "missing": 0,
      "series": [
-      "chain Ethereum: fees 2015-08-07 to 2026-12-06",
-      "chain Ethereum: revenue 2015-08-07 to 2026-12-06",
-      "chain Ethereum: stablecoins 2017-11-29 to 2026-12-07",
-      "chain Ethereum: money locked 2017-09-27 to 2026-12-07"
+      "chain Ethereum: fees 2015-08-07 to 2026-12-07",
+      "chain Ethereum: revenue 2015-08-07 to 2026-12-07",
+      "chain Ethereum: stablecoins 2017-11-29 to 2026-12-08",
+      "chain Ethereum: money locked 2017-09-27 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -148,12 +148,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -170,13 +170,13 @@
    "sources": {
     "exchange": {
      "first": "2017-09-28",
-     "last": "2026-12-06",
-     "days": 3357,
+     "last": "2026-12-07",
+     "days": 3358,
      "missing": 0,
      "series": [
-      "binance-spot LINKBTC 2017-09-28 to 2026-12-06",
-      "binance-spot LINKUSDT 2019-01-16 to 2026-12-06",
-      "coinbase LINK-USD 2019-06-27 to 2026-12-06"
+      "binance-spot LINKBTC 2017-09-28 to 2026-12-07",
+      "binance-spot LINKUSDT 2019-01-16 to 2026-12-07",
+      "coinbase LINK-USD 2019-06-27 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -186,8 +186,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -200,13 +200,13 @@
     },
     "defillama": {
      "first": "2023-12-11",
-     "last": "2026-12-07",
-     "days": 1093,
+     "last": "2026-12-08",
+     "days": 1094,
      "missing": 0,
      "series": [
-      "protocol chainlink: fees 2023-08-07 to 2026-12-06",
-      "protocol chainlink: revenue 2023-08-07 to 2026-12-06",
-      "protocol chainlink: money locked 2023-12-11 to 2026-12-07"
+      "protocol chainlink: fees 2023-08-07 to 2026-12-07",
+      "protocol chainlink: revenue 2023-08-07 to 2026-12-07",
+      "protocol chainlink: money locked 2023-12-11 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -216,12 +216,12 @@
     },
     "github": {
      "first": "2017-11-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 109,
      "missing": 0,
      "series": [
       "commits per month, 109 months, 2017-11 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -238,13 +238,13 @@
    "sources": {
     "exchange": {
      "first": "2020-04-10",
-     "last": "2026-12-06",
-     "days": 2432,
+     "last": "2026-12-07",
+     "days": 2433,
      "missing": 0,
      "series": [
-      "binance-spot SOLBTC 2020-04-10 to 2026-12-06",
-      "binance-spot SOLUSDT 2020-08-11 to 2026-12-06",
-      "coinbase SOL-USD 2021-06-17 to 2026-12-06"
+      "binance-spot SOLBTC 2020-04-10 to 2026-12-07",
+      "binance-spot SOLUSDT 2020-08-11 to 2026-12-07",
+      "coinbase SOL-USD 2021-06-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -254,8 +254,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -268,14 +268,14 @@
     },
     "defillama": {
      "first": "2021-03-17",
-     "last": "2026-12-07",
-     "days": 2092,
+     "last": "2026-12-08",
+     "days": 2093,
      "missing": 0,
      "series": [
-      "chain Solana: fees 2021-01-17 to 2026-12-05",
-      "chain Solana: revenue 2021-01-17 to 2026-12-05",
-      "chain Solana: stablecoins 2021-09-10 to 2026-12-07",
-      "chain Solana: money locked 2021-03-17 to 2026-12-07"
+      "chain Solana: fees 2021-01-17 to 2026-12-06",
+      "chain Solana: revenue 2021-01-17 to 2026-12-06",
+      "chain Solana: stablecoins 2021-09-10 to 2026-12-08",
+      "chain Solana: money locked 2021-03-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -285,12 +285,12 @@
     },
     "github": {
      "first": "2018-02-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 211,
      "missing": 0,
      "series": [
       "commits per month, 211 months, 2018-02 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -307,13 +307,13 @@
    "sources": {
     "exchange": {
      "first": "2020-10-14",
-     "last": "2026-12-06",
-     "days": 2245,
+     "last": "2026-12-07",
+     "days": 2246,
      "missing": 0,
      "series": [
-      "binance-spot NEARBTC 2020-10-14 to 2026-12-06",
-      "binance-spot NEARUSDT 2020-10-14 to 2026-12-06",
-      "coinbase NEAR-USD 2022-09-01 to 2026-12-06"
+      "binance-spot NEARBTC 2020-10-14 to 2026-12-07",
+      "binance-spot NEARUSDT 2020-10-14 to 2026-12-07",
+      "coinbase NEAR-USD 2022-09-01 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -323,8 +323,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -337,15 +337,15 @@
     },
     "defillama": {
      "first": "2021-08-20",
-     "last": "2026-12-07",
-     "days": 1936,
+     "last": "2026-12-08",
+     "days": 1937,
      "missing": 0,
      "series": [
-      "chain Near: stablecoins 2022-07-10 to 2026-12-07",
-      "chain Near: money locked 2021-08-20 to 2026-12-07",
-      "protocol near-protocol: fees 2025-05-10 to 2026-12-05",
-      "protocol near-protocol: revenue 2025-05-10 to 2026-12-05",
-      "protocol near-protocol: money locked 2023-07-11 to 2026-12-07"
+      "chain Near: stablecoins 2022-07-10 to 2026-12-08",
+      "chain Near: money locked 2021-08-20 to 2026-12-08",
+      "protocol near-protocol: fees 2025-05-10 to 2026-12-06",
+      "protocol near-protocol: revenue 2025-05-10 to 2026-12-06",
+      "protocol near-protocol: money locked 2023-07-11 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -355,12 +355,12 @@
     },
     "github": {
      "first": "2018-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 195,
      "missing": 0,
      "series": [
       "commits per month, 195 months, 2018-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -377,13 +377,13 @@
    "sources": {
     "exchange": {
      "first": "2020-09-17",
-     "last": "2026-12-06",
-     "days": 2272,
+     "last": "2026-12-07",
+     "days": 2273,
      "missing": 0,
      "series": [
-      "binance-spot UNIBTC 2020-09-17 to 2026-12-06",
-      "binance-spot UNIUSDT 2020-09-17 to 2026-12-06",
-      "coinbase UNI-USD 2020-09-17 to 2026-12-06"
+      "binance-spot UNIBTC 2020-09-17 to 2026-12-07",
+      "binance-spot UNIUSDT 2020-09-17 to 2026-12-07",
+      "coinbase UNI-USD 2020-09-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -393,8 +393,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -407,13 +407,13 @@
     },
     "defillama": {
      "first": "2018-11-03",
-     "last": "2026-12-07",
-     "days": 2957,
+     "last": "2026-12-08",
+     "days": 2958,
      "missing": 0,
      "series": [
-      "protocol uniswap: fees 2018-11-03 to 2026-12-06",
-      "protocol uniswap: revenue 2020-05-15 to 2026-12-06",
-      "protocol uniswap: money locked 2018-11-03 to 2026-12-07"
+      "protocol uniswap: fees 2018-11-03 to 2026-12-07",
+      "protocol uniswap: revenue 2020-05-15 to 2026-12-07",
+      "protocol uniswap: money locked 2018-11-03 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -423,12 +423,12 @@
     },
     "github": {
      "first": "2019-08-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 172,
      "missing": 0,
      "series": [
       "commits per month, 172 months, 2019-08 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -445,13 +445,13 @@
    "sources": {
     "exchange": {
      "first": "2024-01-18",
-     "last": "2026-12-06",
-     "days": 1054,
+     "last": "2026-12-07",
+     "days": 1055,
      "missing": 0,
      "series": [
-      "gate ONDO_USDT 2024-01-18 to 2026-12-06",
-      "coinbase ONDO-USD 2024-01-22 to 2026-12-06",
-      "binance-spot ONDOUSDT 2025-04-11 to 2026-12-06"
+      "gate ONDO_USDT 2024-01-18 to 2026-12-07",
+      "coinbase ONDO-USD 2024-01-22 to 2026-12-07",
+      "binance-spot ONDOUSDT 2025-04-11 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -461,8 +461,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -475,12 +475,12 @@
     },
     "defillama": {
      "first": "2025-04-11",
-     "last": "2026-12-06",
-     "days": 605,
+     "last": "2026-12-07",
+     "days": 606,
      "missing": 0,
      "series": [
-      "protocol ondo-finance: fees 2025-04-11 to 2026-12-06",
-      "protocol ondo-finance: revenue 2025-04-11 to 2026-12-06"
+      "protocol ondo-finance: fees 2025-04-11 to 2026-12-07",
+      "protocol ondo-finance: revenue 2025-04-11 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -490,12 +490,12 @@
     },
     "github": {
      "first": "2021-12-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2021-12 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -512,17 +512,17 @@
    "sources": {
     "exchange": {
      "first": "2021-03-17",
-     "last": "2026-12-06",
-     "days": 2090,
+     "last": "2026-12-07",
+     "days": 2091,
      "missing": 276,
      "series": [
-      "gate RENDER_USDT 2021-03-17 to 2026-12-06",
+      "gate RENDER_USDT 2021-03-17 to 2026-12-07",
       "binance-spot RNDRBTC 2021-11-27 to 2024-07-22",
       "binance-spot RNDRUSDT 2021-11-27 to 2024-07-22",
       "coinbase RNDR-USD 2022-02-03 to 2025-06-26",
-      "coinbase RENDER-USD 2024-02-15 to 2026-12-06",
+      "coinbase RENDER-USD 2024-02-15 to 2026-12-07",
       "binance-spot RENDERBTC 2024-07-26 to 2026-10-30",
-      "binance-spot RENDERUSDT 2024-07-26 to 2026-12-06"
+      "binance-spot RENDERUSDT 2024-07-26 to 2026-12-07"
      ],
      "left_out": 537,
      "notes": [
@@ -535,8 +535,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -549,12 +549,12 @@
     },
     "defillama": {
      "first": "2025-06-03",
-     "last": "2026-12-06",
-     "days": 552,
+     "last": "2026-12-07",
+     "days": 553,
      "missing": 0,
      "series": [
-      "protocol render-network-bme: fees 2025-06-03 to 2026-12-06",
-      "protocol render-network-bme: revenue 2025-06-03 to 2026-12-06"
+      "protocol render-network-bme: fees 2025-06-03 to 2026-12-07",
+      "protocol render-network-bme: revenue 2025-06-03 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -586,14 +586,14 @@
    "sources": {
     "exchange": {
      "first": "2020-10-07",
-     "last": "2026-12-06",
-     "days": 2252,
+     "last": "2026-12-07",
+     "days": 2253,
      "missing": 4,
      "series": [
-      "gate AAVE_USDT 2020-10-07 to 2026-12-06",
+      "gate AAVE_USDT 2020-10-07 to 2026-12-07",
       "binance-spot AAVEBTC 2020-10-15 to 2026-10-30",
-      "binance-spot AAVEUSDT 2020-10-15 to 2026-12-06",
-      "coinbase AAVE-USD 2020-12-15 to 2026-12-06"
+      "binance-spot AAVEUSDT 2020-10-15 to 2026-12-07",
+      "coinbase AAVE-USD 2020-12-15 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -605,8 +605,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -619,13 +619,13 @@
     },
     "defillama": {
      "first": "2020-05-20",
-     "last": "2026-12-07",
-     "days": 2393,
+     "last": "2026-12-08",
+     "days": 2394,
      "missing": 0,
      "series": [
-      "protocol aave: fees 2020-12-04 to 2026-12-06",
-      "protocol aave: revenue 2020-12-04 to 2026-12-06",
-      "protocol aave: money locked 2020-05-20 to 2026-12-07"
+      "protocol aave: fees 2020-12-04 to 2026-12-07",
+      "protocol aave: revenue 2020-12-04 to 2026-12-07",
+      "protocol aave: money locked 2020-05-20 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -635,12 +635,12 @@
     },
     "github": {
      "first": "2019-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 117,
      "missing": 0,
      "series": [
       "commits per month, 117 months, 2019-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -657,13 +657,13 @@
    "sources": {
     "exchange": {
      "first": "2020-09-22",
-     "last": "2026-12-06",
-     "days": 2267,
+     "last": "2026-12-07",
+     "days": 2268,
      "missing": 0,
      "series": [
-      "binance-spot AVAXBTC 2020-09-22 to 2026-12-06",
-      "binance-spot AVAXUSDT 2020-09-22 to 2026-12-06",
-      "coinbase AVAX-USD 2021-09-30 to 2026-12-06"
+      "binance-spot AVAXBTC 2020-09-22 to 2026-12-07",
+      "binance-spot AVAXUSDT 2020-09-22 to 2026-12-07",
+      "coinbase AVAX-USD 2021-09-30 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -673,8 +673,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -687,14 +687,14 @@
     },
     "defillama": {
      "first": "2021-02-02",
-     "last": "2026-12-07",
-     "days": 2135,
+     "last": "2026-12-08",
+     "days": 2136,
      "missing": 0,
      "series": [
-      "chain Avalanche: fees 2022-11-08 to 2026-12-06",
-      "chain Avalanche: revenue 2022-11-08 to 2026-12-06",
-      "chain Avalanche: stablecoins 2021-02-03 to 2026-12-07",
-      "chain Avalanche: money locked 2021-02-02 to 2026-12-07"
+      "chain Avalanche: fees 2022-11-08 to 2026-12-07",
+      "chain Avalanche: revenue 2022-11-08 to 2026-12-07",
+      "chain Avalanche: stablecoins 2021-02-03 to 2026-12-08",
+      "chain Avalanche: money locked 2021-02-02 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -704,12 +704,12 @@
     },
     "github": {
      "first": "2019-08-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 85,
      "missing": 0,
      "series": [
       "commits per month, 85 months, 2019-08 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -726,13 +726,13 @@
    "sources": {
     "exchange": {
      "first": "2023-05-03",
-     "last": "2026-12-06",
-     "days": 1314,
+     "last": "2026-12-07",
+     "days": 1315,
      "missing": 0,
      "series": [
-      "binance-spot SUIBTC 2023-05-03 to 2026-12-06",
-      "binance-spot SUIUSDT 2023-05-03 to 2026-12-06",
-      "coinbase SUI-USD 2023-05-18 to 2026-12-06"
+      "binance-spot SUIBTC 2023-05-03 to 2026-12-07",
+      "binance-spot SUIUSDT 2023-05-03 to 2026-12-07",
+      "coinbase SUI-USD 2023-05-18 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -742,8 +742,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -756,14 +756,14 @@
     },
     "defillama": {
      "first": "2023-05-06",
-     "last": "2026-12-07",
-     "days": 1312,
+     "last": "2026-12-08",
+     "days": 1313,
      "missing": 0,
      "series": [
-      "chain Sui: fees 2024-07-01 to 2026-12-05",
-      "chain Sui: revenue 2024-07-01 to 2026-12-05",
-      "chain Sui: stablecoins 2024-01-23 to 2026-12-07",
-      "chain Sui: money locked 2023-05-06 to 2026-12-07"
+      "chain Sui: fees 2024-07-01 to 2026-12-06",
+      "chain Sui: revenue 2024-07-01 to 2026-12-06",
+      "chain Sui: stablecoins 2024-01-23 to 2026-12-08",
+      "chain Sui: money locked 2023-05-06 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -773,12 +773,12 @@
     },
     "github": {
      "first": "2020-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 71,
      "missing": 0,
      "series": [
       "commits per month, 71 months, 2020-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -795,13 +795,13 @@
    "sources": {
     "exchange": {
      "first": "2019-02-28",
-     "last": "2026-12-06",
-     "days": 2839,
+     "last": "2026-12-07",
+     "days": 2840,
      "missing": 0,
      "series": [
-      "binance-spot FETBTC 2019-02-28 to 2026-12-06",
-      "binance-spot FETUSDT 2019-02-28 to 2026-12-06",
-      "coinbase FET-USD 2021-07-27 to 2026-12-06"
+      "binance-spot FETBTC 2019-02-28 to 2026-12-07",
+      "binance-spot FETUSDT 2019-02-28 to 2026-12-07",
+      "coinbase FET-USD 2021-07-27 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -811,8 +811,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -837,12 +837,12 @@
     },
     "github": {
      "first": "2019-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 92,
      "missing": 0,
      "series": [
       "commits per month, 92 months, 2019-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -859,13 +859,13 @@
    "sources": {
     "exchange": {
      "first": "2020-08-17",
-     "last": "2026-12-06",
-     "days": 2303,
+     "last": "2026-12-07",
+     "days": 2304,
      "missing": 472,
      "series": [
       "binance-spot OCEANBTC 2020-08-17 to 2024-07-01",
       "binance-spot OCEANUSDT 2020-08-19 to 2024-07-01",
-      "coinbase OCEAN-USD 2022-09-08 to 2026-12-06"
+      "coinbase OCEAN-USD 2022-09-08 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -875,8 +875,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -901,12 +901,12 @@
     },
     "github": {
      "first": "2020-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 118,
      "missing": 0,
      "series": [
       "commits per month, 118 months, 2020-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -923,13 +923,13 @@
    "sources": {
     "exchange": {
      "first": "2023-07-24",
-     "last": "2026-12-06",
-     "days": 1232,
+     "last": "2026-12-07",
+     "days": 1233,
      "missing": 0,
      "series": [
-      "binance-spot WLDBTC 2023-07-24 to 2026-12-06",
-      "binance-spot WLDUSDT 2023-07-24 to 2026-12-06",
-      "coinbase WLD-USD 2025-04-30 to 2026-12-06"
+      "binance-spot WLDBTC 2023-07-24 to 2026-12-07",
+      "binance-spot WLDUSDT 2023-07-24 to 2026-12-07",
+      "coinbase WLD-USD 2025-04-30 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -939,8 +939,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -953,13 +953,13 @@
     },
     "defillama": {
      "first": "2024-10-22",
-     "last": "2026-12-07",
-     "days": 777,
+     "last": "2026-12-08",
+     "days": 778,
      "missing": 0,
      "series": [
-      "chain World Chain: fees 2024-06-28 to 2026-12-05",
-      "chain World Chain: stablecoins 2025-02-20 to 2026-12-07",
-      "chain World Chain: money locked 2024-10-22 to 2026-12-07"
+      "chain World Chain: fees 2024-06-28 to 2026-12-06",
+      "chain World Chain: stablecoins 2025-02-20 to 2026-12-08",
+      "chain World Chain: money locked 2024-10-22 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -969,12 +969,12 @@
     },
     "github": {
      "first": "2022-03-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 56,
      "missing": 0,
      "series": [
       "commits per month, 56 months, 2022-03 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -999,9 +999,9 @@
       "binance-spot MKRBTC 2020-07-23 to 2025-09-15",
       "binance-spot MKRUSDT 2020-07-23 to 2025-09-15"
      ],
-     "left_out": 26,
+     "left_out": 28,
      "notes": [
-      "coinbase MKR-USD: 26 days with no trading (2026-11-10 to 2026-12-05), the exchange repeated its last price; counted as missing, not as prices"
+      "coinbase MKR-USD: 28 days with no trading (2026-11-10 to 2026-12-07), the exchange repeated its last price; counted as missing, not as prices"
      ],
      "first_traded": "2017-12-20",
      "missing_before": 902,
@@ -1009,8 +1009,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1023,13 +1023,13 @@
     },
     "defillama": {
      "first": "2019-01-04",
-     "last": "2026-12-07",
-     "days": 2895,
+     "last": "2026-12-08",
+     "days": 2896,
      "missing": 0,
      "series": [
-      "protocol sky: fees 2019-11-18 to 2026-12-06",
-      "protocol sky: revenue 2019-11-18 to 2026-12-06",
-      "protocol sky: money locked 2019-01-04 to 2026-12-07"
+      "protocol sky: fees 2019-11-18 to 2026-12-07",
+      "protocol sky: revenue 2019-11-18 to 2026-12-07",
+      "protocol sky: money locked 2019-01-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1039,12 +1039,12 @@
     },
     "github": {
      "first": "2018-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 182,
      "missing": 0,
      "series": [
       "commits per month, 182 months, 2018-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1061,14 +1061,14 @@
    "sources": {
     "exchange": {
      "first": "2021-10-27",
-     "last": "2026-12-06",
-     "days": 1867,
+     "last": "2026-12-07",
+     "days": 1868,
      "missing": 182,
      "series": [
-      "gate PENDLE_USDT 2021-10-27 to 2026-12-06",
+      "gate PENDLE_USDT 2021-10-27 to 2026-12-07",
       "binance-spot PENDLEBTC 2023-07-03 to 2026-10-30",
-      "binance-spot PENDLEUSDT 2023-07-03 to 2026-12-06",
-      "coinbase PENDLE-USD 2025-03-27 to 2026-12-06"
+      "binance-spot PENDLEUSDT 2023-07-03 to 2026-12-07",
+      "coinbase PENDLE-USD 2025-03-27 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1078,8 +1078,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1092,13 +1092,13 @@
     },
     "defillama": {
      "first": "2021-06-16",
-     "last": "2026-12-07",
-     "days": 2001,
+     "last": "2026-12-08",
+     "days": 2002,
      "missing": 0,
      "series": [
-      "protocol pendle: fees 2023-07-07 to 2026-12-06",
-      "protocol pendle: revenue 2023-07-07 to 2026-12-06",
-      "protocol pendle: money locked 2021-06-16 to 2026-12-07"
+      "protocol pendle: fees 2023-07-07 to 2026-12-07",
+      "protocol pendle: revenue 2023-07-07 to 2026-12-07",
+      "protocol pendle: money locked 2021-06-16 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1108,12 +1108,12 @@
     },
     "github": {
      "first": "2022-12-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 48,
      "missing": 0,
      "series": [
       "commits per month, 48 months, 2022-12 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1130,14 +1130,14 @@
    "sources": {
     "exchange": {
      "first": "2020-08-30",
-     "last": "2026-12-06",
-     "days": 2290,
+     "last": "2026-12-07",
+     "days": 2291,
      "missing": 123,
      "series": [
-      "gate UMA_USDT 2020-08-30 to 2026-12-06",
-      "coinbase UMA-USD 2020-09-08 to 2026-12-06",
+      "gate UMA_USDT 2020-08-30 to 2026-12-07",
+      "coinbase UMA-USD 2020-09-08 to 2026-12-07",
       "binance-spot UMABTC 2020-09-09 to 2025-12-11",
-      "binance-spot UMAUSDT 2020-09-09 to 2026-12-06"
+      "binance-spot UMAUSDT 2020-09-09 to 2026-12-07"
      ],
      "left_out": 2,
      "notes": [
@@ -1150,8 +1150,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1176,12 +1176,12 @@
     },
     "github": {
      "first": "2018-07-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 101,
      "missing": 0,
      "series": [
       "commits per month, 101 months, 2018-07 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1198,14 +1198,14 @@
    "sources": {
     "exchange": {
      "first": "2021-08-30",
-     "last": "2026-12-06",
-     "days": 1925,
+     "last": "2026-12-07",
+     "days": 1926,
      "missing": 1582,
      "series": [
       "binance-spot GNOBTC 2021-08-30 to 2022-06-16",
-      "binance-spot GNOUSDT 2021-08-30 to 2026-12-06",
-      "gate GNO_USDT 2021-08-30 to 2026-12-06",
-      "coinbase GNO-USD 2022-07-21 to 2026-12-06"
+      "binance-spot GNOUSDT 2021-08-30 to 2026-12-07",
+      "gate GNO_USDT 2021-08-30 to 2026-12-07",
+      "coinbase GNO-USD 2022-07-21 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -1217,8 +1217,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1231,14 +1231,14 @@
     },
     "defillama": {
      "first": "2021-02-17",
-     "last": "2026-12-07",
-     "days": 2120,
+     "last": "2026-12-08",
+     "days": 2121,
      "missing": 0,
      "series": [
-      "chain Gnosis: fees 2019-11-27 to 2026-12-06",
-      "chain Gnosis: revenue 2026-04-27 to 2026-12-06",
-      "chain Gnosis: stablecoins 2020-12-31 to 2026-12-07",
-      "chain Gnosis: money locked 2021-02-17 to 2026-12-07"
+      "chain Gnosis: fees 2019-11-27 to 2026-12-07",
+      "chain Gnosis: revenue 2026-04-27 to 2026-12-07",
+      "chain Gnosis: stablecoins 2020-12-31 to 2026-12-08",
+      "chain Gnosis: money locked 2021-02-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1248,12 +1248,12 @@
     },
     "github": {
      "first": "2017-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 140,
      "missing": 0,
      "series": [
       "commits per month, 140 months, 2017-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1291,8 +1291,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1305,11 +1305,11 @@
     },
     "defillama": {
      "first": "2020-03-14",
-     "last": "2026-12-06",
-     "days": 2448,
+     "last": "2026-12-07",
+     "days": 2449,
      "missing": 11,
      "series": [
-      "protocol augur: money locked 2020-03-14 to 2026-12-06"
+      "protocol augur: money locked 2020-03-14 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1319,12 +1319,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 133,
      "missing": 0,
      "series": [
       "commits per month, 133 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1341,14 +1341,14 @@
    "sources": {
     "exchange": {
      "first": "2017-11-30",
-     "last": "2026-12-06",
-     "days": 3294,
+     "last": "2026-12-07",
+     "days": 3295,
      "missing": 43,
      "series": [
-      "binance-spot ADABTC 2017-11-30 to 2026-12-06",
-      "gate ADA_USDT 2017-12-20 to 2026-12-06",
-      "binance-spot ADAUSDT 2018-04-17 to 2026-12-06",
-      "coinbase ADA-USD 2021-03-18 to 2026-12-06"
+      "binance-spot ADABTC 2017-11-30 to 2026-12-07",
+      "gate ADA_USDT 2017-12-20 to 2026-12-07",
+      "binance-spot ADAUSDT 2018-04-17 to 2026-12-07",
+      "coinbase ADA-USD 2021-03-18 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -1360,8 +1360,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1374,14 +1374,14 @@
     },
     "defillama": {
      "first": "2022-01-02",
-     "last": "2026-12-07",
-     "days": 1801,
+     "last": "2026-12-08",
+     "days": 1802,
      "missing": 0,
      "series": [
-      "chain Cardano: fees 2018-09-23 to 2026-12-06",
-      "chain Cardano: revenue 2018-09-23 to 2026-12-06",
-      "chain Cardano: stablecoins 2022-11-24 to 2026-12-07",
-      "chain Cardano: money locked 2022-01-02 to 2026-12-07"
+      "chain Cardano: fees 2018-09-23 to 2026-12-07",
+      "chain Cardano: revenue 2018-09-23 to 2026-12-07",
+      "chain Cardano: stablecoins 2022-11-24 to 2026-12-08",
+      "chain Cardano: money locked 2022-01-02 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1391,12 +1391,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 209,
      "missing": 0,
      "series": [
       "commits per month, 209 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1413,13 +1413,13 @@
    "sources": {
     "exchange": {
      "first": "2022-10-19",
-     "last": "2026-12-06",
-     "days": 1510,
+     "last": "2026-12-07",
+     "days": 1511,
      "missing": 0,
      "series": [
       "binance-spot APTBTC 2022-10-19 to 2026-08-14",
-      "binance-spot APTUSDT 2022-10-19 to 2026-12-06",
-      "coinbase APT-USD 2022-10-19 to 2026-12-06"
+      "binance-spot APTUSDT 2022-10-19 to 2026-12-07",
+      "coinbase APT-USD 2022-10-19 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1429,8 +1429,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1443,14 +1443,14 @@
     },
     "defillama": {
      "first": "2022-10-21",
-     "last": "2026-12-07",
-     "days": 1509,
+     "last": "2026-12-08",
+     "days": 1510,
      "missing": 0,
      "series": [
-      "chain Aptos: fees 2022-10-18 to 2026-12-06",
-      "chain Aptos: revenue 2026-04-27 to 2026-12-06",
-      "chain Aptos: stablecoins 2022-10-25 to 2026-12-07",
-      "chain Aptos: money locked 2022-10-21 to 2026-12-07"
+      "chain Aptos: fees 2022-10-18 to 2026-12-07",
+      "chain Aptos: revenue 2026-04-27 to 2026-12-07",
+      "chain Aptos: stablecoins 2022-10-25 to 2026-12-08",
+      "chain Aptos: money locked 2022-10-21 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1460,12 +1460,12 @@
     },
     "github": {
      "first": "2019-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 90,
      "missing": 0,
      "series": [
       "commits per month, 90 months, 2019-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1482,13 +1482,13 @@
    "sources": {
     "exchange": {
      "first": "2017-01-01",
-     "last": "2026-12-06",
-     "days": 3627,
+     "last": "2026-12-07",
+     "days": 3628,
      "missing": 0,
      "series": [
-      "coinbase LTC-USD 2017-01-01 to 2026-12-06",
-      "binance-spot LTCBTC 2017-07-14 to 2026-12-06",
-      "binance-spot LTCUSDT 2017-12-13 to 2026-12-06"
+      "coinbase LTC-USD 2017-01-01 to 2026-12-07",
+      "binance-spot LTCBTC 2017-07-14 to 2026-12-07",
+      "binance-spot LTCUSDT 2017-12-13 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1498,8 +1498,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1512,12 +1512,12 @@
     },
     "defillama": {
      "first": "2022-05-18",
-     "last": "2026-12-07",
-     "days": 1665,
+     "last": "2026-12-08",
+     "days": 1666,
      "missing": 0,
      "series": [
-      "chain Litecoin: fees 2013-04-01 to 2026-12-06",
-      "chain Litecoin: money locked 2022-05-18 to 2026-12-07"
+      "chain Litecoin: fees 2013-04-01 to 2026-12-07",
+      "chain Litecoin: money locked 2022-05-18 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1527,12 +1527,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1549,14 +1549,14 @@
    "sources": {
     "exchange": {
      "first": "2017-10-12",
-     "last": "2026-12-06",
-     "days": 3343,
+     "last": "2026-12-07",
+     "days": 3344,
      "missing": 71,
      "series": [
-      "gate BCH_USDT 2017-10-12 to 2026-12-06",
-      "coinbase BCH-USD 2017-12-20 to 2026-12-06",
-      "binance-spot BCHBTC 2019-11-28 to 2026-12-06",
-      "binance-spot BCHUSDT 2019-11-28 to 2026-12-06"
+      "gate BCH_USDT 2017-10-12 to 2026-12-07",
+      "coinbase BCH-USD 2017-12-20 to 2026-12-07",
+      "binance-spot BCHBTC 2019-11-28 to 2026-12-07",
+      "binance-spot BCHUSDT 2019-11-28 to 2026-12-07"
      ],
      "left_out": 5,
      "notes": [
@@ -1569,8 +1569,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1583,13 +1583,13 @@
     },
     "defillama": {
      "first": "2022-05-18",
-     "last": "2026-12-07",
-     "days": 1594,
+     "last": "2026-12-08",
+     "days": 1595,
      "missing": 71,
      "series": [
-      "chain Bitcoincash: fees 2025-05-30 to 2026-12-05",
-      "chain Bitcoincash: revenue 2025-05-30 to 2026-12-05",
-      "chain Bitcoincash: money locked 2022-05-18 to 2026-12-07"
+      "chain Bitcoincash: fees 2025-05-30 to 2026-12-06",
+      "chain Bitcoincash: revenue 2025-05-30 to 2026-12-06",
+      "chain Bitcoincash: money locked 2022-05-18 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1599,12 +1599,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 231,
      "missing": 0,
      "series": [
       "commits per month, 231 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1621,14 +1621,14 @@
    "sources": {
     "exchange": {
      "first": "2020-08-26",
-     "last": "2026-12-06",
-     "days": 2294,
+     "last": "2026-12-07",
+     "days": 2295,
      "missing": 346,
      "series": [
-      "binance-spot PAXGBTC 2020-08-26 to 2026-12-06",
-      "binance-spot PAXGUSDT 2020-08-28 to 2026-12-06",
-      "gate PAXG_USDT 2025-03-21 to 2026-12-06",
-      "coinbase PAXG-USD 2025-05-08 to 2026-12-06"
+      "binance-spot PAXGBTC 2020-08-26 to 2026-12-07",
+      "binance-spot PAXGUSDT 2020-08-28 to 2026-12-07",
+      "gate PAXG_USDT 2025-03-21 to 2026-12-07",
+      "coinbase PAXG-USD 2025-05-08 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1638,8 +1638,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1664,12 +1664,12 @@
     },
     "github": {
      "first": "2019-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 87,
      "missing": 0,
      "series": [
       "commits per month, 87 months, 2019-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1686,14 +1686,14 @@
    "sources": {
     "exchange": {
      "first": "2017-10-23",
-     "last": "2026-12-06",
-     "days": 3332,
+     "last": "2026-12-07",
+     "days": 3333,
      "missing": 295,
      "series": [
-      "gate XRP_USDT 2017-10-23 to 2026-12-06",
-      "binance-spot XRPBTC 2017-11-02 to 2026-12-06",
-      "binance-spot XRPUSDT 2018-05-04 to 2026-12-06",
-      "coinbase XRP-USD 2019-02-26 to 2026-12-06"
+      "gate XRP_USDT 2017-10-23 to 2026-12-07",
+      "binance-spot XRPBTC 2017-11-02 to 2026-12-07",
+      "binance-spot XRPUSDT 2018-05-04 to 2026-12-07",
+      "coinbase XRP-USD 2019-02-26 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -1705,8 +1705,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1719,14 +1719,14 @@
     },
     "defillama": {
      "first": "2024-03-23",
-     "last": "2026-12-07",
-     "days": 990,
+     "last": "2026-12-08",
+     "days": 991,
      "missing": 0,
      "series": [
-      "chain XRPL: fees 2024-10-16 to 2026-12-06",
-      "chain XRPL: revenue 2024-10-16 to 2026-12-06",
-      "chain XRPL: stablecoins 2025-04-02 to 2026-12-07",
-      "chain XRPL: money locked 2024-03-23 to 2026-12-07"
+      "chain XRPL: fees 2024-10-16 to 2026-12-07",
+      "chain XRPL: revenue 2024-10-16 to 2026-12-07",
+      "chain XRPL: stablecoins 2025-04-02 to 2026-12-08",
+      "chain XRPL: money locked 2024-03-23 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1736,12 +1736,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 237,
      "missing": 0,
      "series": [
       "commits per month, 237 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1758,14 +1758,14 @@
    "sources": {
     "exchange": {
      "first": "2017-12-08",
-     "last": "2026-12-06",
-     "days": 3286,
+     "last": "2026-12-07",
+     "days": 3287,
      "missing": 341,
      "series": [
       "binance-spot XLMBTC 2017-12-08 to 2026-05-22",
-      "gate XLM_USDT 2018-02-13 to 2026-12-06",
-      "binance-spot XLMUSDT 2018-05-31 to 2026-12-06",
-      "coinbase XLM-USD 2019-03-14 to 2026-12-06"
+      "gate XLM_USDT 2018-02-13 to 2026-12-07",
+      "binance-spot XLMUSDT 2018-05-31 to 2026-12-07",
+      "coinbase XLM-USD 2019-03-14 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -1777,8 +1777,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1791,14 +1791,14 @@
     },
     "defillama": {
      "first": "2024-02-27",
-     "last": "2026-12-07",
-     "days": 1015,
+     "last": "2026-12-08",
+     "days": 1016,
      "missing": 0,
      "series": [
-      "chain Stellar: fees 2020-01-01 to 2026-12-05",
-      "chain Stellar: revenue 2020-01-01 to 2026-12-05",
-      "chain Stellar: stablecoins 2022-05-12 to 2026-12-07",
-      "chain Stellar: money locked 2024-02-27 to 2026-12-07"
+      "chain Stellar: fees 2020-01-01 to 2026-12-06",
+      "chain Stellar: revenue 2020-01-01 to 2026-12-06",
+      "chain Stellar: stablecoins 2022-05-12 to 2026-12-08",
+      "chain Stellar: money locked 2024-02-27 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1808,12 +1808,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1830,12 +1830,12 @@
    "sources": {
     "exchange": {
      "first": "2017-10-31",
-     "last": "2026-12-06",
-     "days": 3324,
+     "last": "2026-12-07",
+     "days": 3325,
      "missing": 0,
      "series": [
-      "binance-spot TRXBTC 2017-10-31 to 2026-12-06",
-      "binance-spot TRXUSDT 2018-06-11 to 2026-12-06"
+      "binance-spot TRXBTC 2017-10-31 to 2026-12-07",
+      "binance-spot TRXUSDT 2018-06-11 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1845,8 +1845,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1859,14 +1859,14 @@
     },
     "defillama": {
      "first": "2020-04-03",
-     "last": "2026-12-07",
-     "days": 2440,
+     "last": "2026-12-08",
+     "days": 2441,
      "missing": 0,
      "series": [
-      "chain Tron: fees 2020-02-15 to 2026-12-05",
-      "chain Tron: revenue 2020-02-15 to 2026-12-05",
-      "chain Tron: stablecoins 2019-04-16 to 2026-12-07",
-      "chain Tron: money locked 2020-04-03 to 2026-12-07"
+      "chain Tron: fees 2020-02-15 to 2026-12-06",
+      "chain Tron: revenue 2020-02-15 to 2026-12-06",
+      "chain Tron: stablecoins 2019-04-16 to 2026-12-08",
+      "chain Tron: money locked 2020-04-03 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1876,12 +1876,12 @@
     },
     "github": {
      "first": "2017-12-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 108,
      "missing": 0,
      "series": [
       "commits per month, 108 months, 2017-12 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1898,13 +1898,13 @@
    "sources": {
     "exchange": {
      "first": "2020-10-15",
-     "last": "2026-12-06",
-     "days": 2244,
+     "last": "2026-12-07",
+     "days": 2245,
      "missing": 0,
      "series": [
-      "binance-spot FILBTC 2020-10-15 to 2026-12-06",
-      "binance-spot FILUSDT 2020-10-15 to 2026-12-06",
-      "coinbase FIL-USD 2020-12-09 to 2026-12-06"
+      "binance-spot FILBTC 2020-10-15 to 2026-12-07",
+      "binance-spot FILUSDT 2020-10-15 to 2026-12-07",
+      "coinbase FIL-USD 2020-12-09 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -1914,8 +1914,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -1928,14 +1928,14 @@
     },
     "defillama": {
      "first": "2022-07-13",
-     "last": "2026-12-07",
-     "days": 1609,
+     "last": "2026-12-08",
+     "days": 1610,
      "missing": 0,
      "series": [
-      "chain Filecoin: fees 2024-09-23 to 2026-12-06",
-      "chain Filecoin: revenue 2024-10-01 to 2026-12-06",
-      "chain Filecoin: stablecoins 2025-03-28 to 2026-12-07",
-      "chain Filecoin: money locked 2022-07-13 to 2026-12-07"
+      "chain Filecoin: fees 2024-09-23 to 2026-12-07",
+      "chain Filecoin: revenue 2024-10-01 to 2026-12-07",
+      "chain Filecoin: stablecoins 2025-03-28 to 2026-12-08",
+      "chain Filecoin: money locked 2022-07-13 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1945,12 +1945,12 @@
     },
     "github": {
      "first": "2019-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 90,
      "missing": 0,
      "series": [
       "commits per month, 90 months, 2019-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -1967,14 +1967,14 @@
    "sources": {
     "exchange": {
      "first": "2020-09-24",
-     "last": "2026-12-06",
-     "days": 2265,
+     "last": "2026-12-07",
+     "days": 2266,
      "missing": 160,
      "series": [
       "binance-spot HNTBTC 2020-09-24 to 2022-10-14",
       "binance-spot HNTUSDT 2020-09-24 to 2022-10-14",
-      "gate HNT_USDT 2021-05-14 to 2026-12-06",
-      "coinbase HNT-USD 2023-07-12 to 2026-12-06"
+      "gate HNT_USDT 2021-05-14 to 2026-12-07",
+      "coinbase HNT-USD 2023-07-12 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -1986,8 +1986,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2000,12 +2000,12 @@
     },
     "defillama": {
      "first": "2025-10-21",
-     "last": "2026-12-05",
-     "days": 411,
+     "last": "2026-12-06",
+     "days": 412,
      "missing": 0,
      "series": [
-      "protocol helium-network: fees 2025-10-21 to 2026-12-05",
-      "protocol helium-network: revenue 2025-10-21 to 2026-12-05"
+      "protocol helium-network: fees 2025-10-21 to 2026-12-06",
+      "protocol helium-network: revenue 2025-10-21 to 2026-12-06"
      ],
      "left_out": 0,
      "notes": [],
@@ -2015,12 +2015,12 @@
     },
     "github": {
      "first": "2018-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 155,
      "missing": 0,
      "series": [
       "commits per month, 155 months, 2018-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2037,13 +2037,13 @@
    "sources": {
     "exchange": {
      "first": "2018-01-16",
-     "last": "2026-12-06",
-     "days": 3247,
+     "last": "2026-12-07",
+     "days": 3248,
      "missing": 0,
      "series": [
-      "gate THETA_USDT 2018-01-16 to 2026-12-06",
+      "gate THETA_USDT 2018-01-16 to 2026-12-07",
       "binance-spot THETABTC 2018-05-29 to 2026-10-30",
-      "binance-spot THETAUSDT 2019-04-10 to 2026-12-06"
+      "binance-spot THETAUSDT 2019-04-10 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2055,8 +2055,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2069,12 +2069,12 @@
     },
     "defillama": {
      "first": "2022-01-11",
-     "last": "2026-12-07",
-     "days": 1792,
+     "last": "2026-12-08",
+     "days": 1793,
      "missing": 0,
      "series": [
-      "chain Theta: stablecoins 2022-05-12 to 2026-12-07",
-      "chain Theta: money locked 2022-01-11 to 2026-12-07"
+      "chain Theta: stablecoins 2022-05-12 to 2026-12-08",
+      "chain Theta: money locked 2022-01-11 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2084,12 +2084,12 @@
     },
     "github": {
      "first": "2018-08-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 100,
      "missing": 0,
      "series": [
       "commits per month, 100 months, 2018-08 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2106,13 +2106,13 @@
    "sources": {
     "exchange": {
      "first": "2023-03-23",
-     "last": "2026-12-06",
-     "days": 1355,
+     "last": "2026-12-07",
+     "days": 1356,
      "missing": 0,
      "series": [
-      "binance-spot ARBBTC 2023-03-23 to 2026-12-06",
-      "binance-spot ARBUSDT 2023-03-23 to 2026-12-06",
-      "coinbase ARB-USD 2023-03-23 to 2026-12-06"
+      "binance-spot ARBBTC 2023-03-23 to 2026-12-07",
+      "binance-spot ARBUSDT 2023-03-23 to 2026-12-07",
+      "coinbase ARB-USD 2023-03-23 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2122,8 +2122,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2136,14 +2136,14 @@
     },
     "defillama": {
      "first": "2021-06-04",
-     "last": "2026-12-07",
-     "days": 1952,
+     "last": "2026-12-08",
+     "days": 1953,
      "missing": 61,
      "series": [
-      "chain Arbitrum: fees 2021-08-10 to 2026-12-05",
-      "chain Arbitrum: revenue 2021-08-10 to 2026-12-05",
-      "chain Arbitrum: stablecoins 2021-06-25 to 2026-12-07",
-      "chain Arbitrum: money locked 2021-06-04 to 2026-12-07"
+      "chain Arbitrum: fees 2021-08-10 to 2026-12-06",
+      "chain Arbitrum: revenue 2021-08-10 to 2026-12-06",
+      "chain Arbitrum: stablecoins 2021-06-25 to 2026-12-08",
+      "chain Arbitrum: money locked 2021-06-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2153,12 +2153,12 @@
     },
     "github": {
      "first": "2021-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 110,
      "missing": 0,
      "series": [
       "commits per month, 110 months, 2021-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2175,14 +2175,14 @@
    "sources": {
     "exchange": {
      "first": "2022-05-31",
-     "last": "2026-12-06",
-     "days": 1651,
+     "last": "2026-12-07",
+     "days": 1652,
      "missing": 0,
      "series": [
-      "gate OP_USDT 2022-05-31 to 2026-12-06",
+      "gate OP_USDT 2022-05-31 to 2026-12-07",
       "binance-spot OPBTC 2022-06-01 to 2026-05-08",
-      "binance-spot OPUSDT 2022-06-01 to 2026-12-06",
-      "coinbase OP-USD 2022-06-01 to 2026-12-06"
+      "binance-spot OPUSDT 2022-06-01 to 2026-12-07",
+      "coinbase OP-USD 2022-06-01 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2192,8 +2192,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2206,14 +2206,14 @@
     },
     "defillama": {
      "first": "2021-07-14",
-     "last": "2026-12-07",
-     "days": 1973,
+     "last": "2026-12-08",
+     "days": 1974,
      "missing": 0,
      "series": [
-      "chain OP Mainnet: fees 2021-11-18 to 2026-12-05",
-      "chain OP Mainnet: revenue 2021-11-18 to 2026-12-05",
-      "chain OP Mainnet: stablecoins 2021-11-12 to 2026-12-07",
-      "chain OP Mainnet: money locked 2021-07-14 to 2026-12-07"
+      "chain OP Mainnet: fees 2021-11-18 to 2026-12-06",
+      "chain OP Mainnet: revenue 2021-11-18 to 2026-12-06",
+      "chain OP Mainnet: stablecoins 2021-11-12 to 2026-12-08",
+      "chain OP Mainnet: money locked 2021-07-14 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2223,12 +2223,12 @@
     },
     "github": {
      "first": "2020-02-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 82,
      "missing": 0,
      "series": [
       "commits per month, 82 months, 2020-02 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2245,16 +2245,16 @@
    "sources": {
     "exchange": {
      "first": "2019-04-26",
-     "last": "2026-12-06",
-     "days": 2782,
+     "last": "2026-12-07",
+     "days": 2783,
      "missing": 0,
      "series": [
       "binance-spot MATICBTC 2019-04-26 to 2024-09-10",
       "binance-spot MATICUSDT 2019-04-26 to 2024-09-10",
       "coinbase MATIC-USD 2021-03-11 to 2025-10-14",
-      "coinbase POL-USD 2024-09-04 to 2026-12-06",
+      "coinbase POL-USD 2024-09-04 to 2026-12-07",
       "binance-spot POLBTC 2024-09-13 to 2026-07-31",
-      "binance-spot POLUSDT 2024-09-13 to 2026-12-06"
+      "binance-spot POLUSDT 2024-09-13 to 2026-12-07"
      ],
      "left_out": 327,
      "notes": [
@@ -2266,8 +2266,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2280,14 +2280,14 @@
     },
     "defillama": {
      "first": "2020-10-08",
-     "last": "2026-12-07",
-     "days": 2252,
+     "last": "2026-12-08",
+     "days": 2253,
      "missing": 0,
      "series": [
-      "chain Polygon: fees 2020-09-25 to 2026-12-05",
-      "chain Polygon: revenue 2021-03-26 to 2026-12-05",
-      "chain Polygon: stablecoins 2020-04-01 to 2026-12-07",
-      "chain Polygon: money locked 2020-10-08 to 2026-12-07"
+      "chain Polygon: fees 2020-09-25 to 2026-12-06",
+      "chain Polygon: revenue 2021-03-26 to 2026-12-06",
+      "chain Polygon: stablecoins 2020-04-01 to 2026-12-08",
+      "chain Polygon: money locked 2020-10-08 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2297,12 +2297,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2319,13 +2319,13 @@
    "sources": {
     "exchange": {
      "first": "2024-02-20",
-     "last": "2026-12-06",
-     "days": 1021,
+     "last": "2026-12-07",
+     "days": 1022,
      "missing": 0,
      "series": [
       "binance-spot STRKBTC 2024-02-20 to 2025-05-09",
-      "binance-spot STRKUSDT 2024-02-20 to 2026-12-06",
-      "coinbase STRK-USD 2024-02-21 to 2026-12-06"
+      "binance-spot STRKUSDT 2024-02-20 to 2026-12-07",
+      "coinbase STRK-USD 2024-02-21 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2335,8 +2335,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2349,14 +2349,14 @@
     },
     "defillama": {
      "first": "2022-12-08",
-     "last": "2026-12-07",
-     "days": 1461,
+     "last": "2026-12-08",
+     "days": 1462,
      "missing": 0,
      "series": [
-      "chain Starknet: fees 2022-05-17 to 2026-12-05",
-      "chain Starknet: revenue 2023-11-01 to 2026-12-05",
-      "chain Starknet: stablecoins 2022-05-10 to 2026-12-07",
-      "chain Starknet: money locked 2022-12-08 to 2026-12-07"
+      "chain Starknet: fees 2022-05-17 to 2026-12-06",
+      "chain Starknet: revenue 2023-11-01 to 2026-12-06",
+      "chain Starknet: stablecoins 2022-05-10 to 2026-12-08",
+      "chain Starknet: money locked 2022-12-08 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2366,12 +2366,12 @@
     },
     "github": {
      "first": "2021-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 116,
      "missing": 0,
      "series": [
       "commits per month, 116 months, 2021-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2388,11 +2388,11 @@
    "sources": {
     "exchange": {
      "first": "2023-07-31",
-     "last": "2026-12-06",
-     "days": 1225,
+     "last": "2026-12-07",
+     "days": 1226,
      "missing": 458,
      "series": [
-      "gate MNT_USDT 2023-07-31 to 2026-12-06"
+      "gate MNT_USDT 2023-07-31 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2402,8 +2402,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2416,14 +2416,14 @@
     },
     "defillama": {
      "first": "2023-07-17",
-     "last": "2026-12-07",
-     "days": 1240,
+     "last": "2026-12-08",
+     "days": 1241,
      "missing": 0,
      "series": [
-      "chain Mantle: fees 2023-07-16 to 2026-12-05",
-      "chain Mantle: revenue 2023-07-16 to 2026-12-05",
-      "chain Mantle: stablecoins 2024-07-18 to 2026-12-07",
-      "chain Mantle: money locked 2023-07-17 to 2026-12-07"
+      "chain Mantle: fees 2023-07-16 to 2026-12-06",
+      "chain Mantle: revenue 2023-07-16 to 2026-12-06",
+      "chain Mantle: stablecoins 2024-07-18 to 2026-12-08",
+      "chain Mantle: money locked 2023-07-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2433,12 +2433,12 @@
     },
     "github": {
      "first": "2020-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 125,
      "missing": 0,
      "series": [
       "commits per month, 125 months, 2020-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2455,14 +2455,14 @@
    "sources": {
     "exchange": {
      "first": "2020-08-14",
-     "last": "2026-12-06",
-     "days": 2306,
+     "last": "2026-12-07",
+     "days": 2307,
      "missing": 0,
      "series": [
-      "gate CRV_USDT 2020-08-14 to 2026-12-06",
+      "gate CRV_USDT 2020-08-14 to 2026-12-07",
       "binance-spot CRVBTC 2020-08-15 to 2026-06-05",
-      "binance-spot CRVUSDT 2020-08-15 to 2026-12-06",
-      "coinbase CRV-USD 2021-03-25 to 2026-12-06"
+      "binance-spot CRVUSDT 2020-08-15 to 2026-12-07",
+      "coinbase CRV-USD 2021-03-25 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2474,8 +2474,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2488,13 +2488,13 @@
     },
     "defillama": {
      "first": "2020-02-09",
-     "last": "2026-12-07",
-     "days": 2494,
+     "last": "2026-12-08",
+     "days": 2495,
      "missing": 0,
      "series": [
-      "protocol curve-finance: fees 2020-11-01 to 2026-12-06",
-      "protocol curve-finance: revenue 2020-11-01 to 2026-12-06",
-      "protocol curve-finance: money locked 2020-02-09 to 2026-12-07"
+      "protocol curve-finance: fees 2020-11-01 to 2026-12-07",
+      "protocol curve-finance: revenue 2020-11-01 to 2026-12-07",
+      "protocol curve-finance: money locked 2020-02-09 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2504,12 +2504,12 @@
     },
     "github": {
      "first": "2019-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 144,
      "missing": 0,
      "series": [
       "commits per month, 144 months, 2019-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2526,14 +2526,14 @@
    "sources": {
     "exchange": {
      "first": "2020-06-23",
-     "last": "2026-12-06",
-     "days": 2358,
+     "last": "2026-12-07",
+     "days": 2359,
      "missing": 7,
      "series": [
-      "coinbase COMP-USD 2020-06-23 to 2026-12-06",
+      "coinbase COMP-USD 2020-06-23 to 2026-12-07",
       "binance-spot COMPBTC 2020-06-25 to 2026-01-27",
-      "binance-spot COMPUSDT 2020-06-25 to 2026-12-06",
-      "gate COMP_USDT 2020-06-26 to 2026-12-06"
+      "binance-spot COMPUSDT 2020-06-25 to 2026-12-07",
+      "gate COMP_USDT 2020-06-26 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2545,8 +2545,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2559,13 +2559,13 @@
     },
     "defillama": {
      "first": "2018-09-27",
-     "last": "2026-12-07",
-     "days": 2994,
+     "last": "2026-12-08",
+     "days": 2995,
      "missing": 0,
      "series": [
-      "protocol compound-finance: fees 2019-05-08 to 2026-12-06",
-      "protocol compound-finance: revenue 2019-05-08 to 2026-12-06",
-      "protocol compound-finance: money locked 2018-09-27 to 2026-12-07"
+      "protocol compound-finance: fees 2019-05-08 to 2026-12-07",
+      "protocol compound-finance: revenue 2019-05-08 to 2026-12-07",
+      "protocol compound-finance: money locked 2018-09-27 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2575,12 +2575,12 @@
     },
     "github": {
      "first": "2019-08-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 148,
      "missing": 0,
      "series": [
       "commits per month, 148 months, 2019-08 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2597,14 +2597,14 @@
    "sources": {
     "exchange": {
      "first": "2021-09-14",
-     "last": "2026-12-06",
-     "days": 1910,
+     "last": "2026-12-07",
+     "days": 1911,
      "missing": 252,
      "series": [
-      "gate LDO_USDT 2021-09-14 to 2026-12-06",
+      "gate LDO_USDT 2021-09-14 to 2026-12-07",
       "binance-spot LDOBTC 2022-05-09 to 2026-01-23",
-      "binance-spot LDOUSDT 2022-05-09 to 2026-12-06",
-      "coinbase LDO-USD 2022-11-17 to 2026-12-06"
+      "binance-spot LDOUSDT 2022-05-09 to 2026-12-07",
+      "coinbase LDO-USD 2022-11-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2614,8 +2614,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2628,13 +2628,13 @@
     },
     "defillama": {
      "first": "2020-12-19",
-     "last": "2026-12-06",
-     "days": 2179,
+     "last": "2026-12-08",
+     "days": 2181,
      "missing": 0,
      "series": [
-      "protocol lido: fees 2021-04-30 to 2026-12-06",
-      "protocol lido: revenue 2021-04-30 to 2026-12-06",
-      "protocol lido: money locked 2020-12-19 to 2026-12-06"
+      "protocol lido: fees 2021-04-30 to 2026-12-07",
+      "protocol lido: revenue 2021-04-30 to 2026-12-07",
+      "protocol lido: money locked 2020-12-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2644,12 +2644,12 @@
     },
     "github": {
      "first": "2020-07-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 153,
      "missing": 0,
      "series": [
       "commits per month, 153 months, 2020-07 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2666,14 +2666,14 @@
    "sources": {
     "exchange": {
      "first": "2020-07-09",
-     "last": "2026-12-06",
-     "days": 2342,
+     "last": "2026-12-07",
+     "days": 2343,
      "missing": 841,
      "series": [
       "binance-spot SNXBTC 2020-07-09 to 2026-02-03",
-      "binance-spot SNXUSDT 2020-07-09 to 2026-12-06",
-      "gate SNX_USDT 2020-08-06 to 2026-12-06",
-      "coinbase SNX-USD 2020-12-15 to 2026-12-06"
+      "binance-spot SNXUSDT 2020-07-09 to 2026-12-07",
+      "gate SNX_USDT 2020-08-06 to 2026-12-07",
+      "coinbase SNX-USD 2020-12-15 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2685,8 +2685,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2699,13 +2699,13 @@
     },
     "defillama": {
      "first": "2019-08-09",
-     "last": "2026-12-07",
-     "days": 2678,
+     "last": "2026-12-08",
+     "days": 2679,
      "missing": 0,
      "series": [
-      "protocol synthetix: fees 2021-11-12 to 2026-12-06",
-      "protocol synthetix: revenue 2021-11-12 to 2026-12-06",
-      "protocol synthetix: money locked 2019-08-09 to 2026-12-07"
+      "protocol synthetix: fees 2021-11-12 to 2026-12-07",
+      "protocol synthetix: revenue 2021-11-12 to 2026-12-07",
+      "protocol synthetix: money locked 2019-08-09 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2715,12 +2715,12 @@
     },
     "github": {
      "first": "2021-02-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 70,
      "missing": 0,
      "series": [
       "commits per month, 70 months, 2021-02 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2737,13 +2737,13 @@
    "sources": {
     "exchange": {
      "first": "2020-12-17",
-     "last": "2026-12-06",
-     "days": 2181,
+     "last": "2026-12-07",
+     "days": 2182,
      "missing": 0,
      "series": [
       "binance-spot GRTBTC 2020-12-17 to 2026-04-10",
-      "binance-spot GRTUSDT 2020-12-17 to 2026-12-06",
-      "coinbase GRT-USD 2020-12-17 to 2026-12-06"
+      "binance-spot GRTUSDT 2020-12-17 to 2026-12-07",
+      "coinbase GRT-USD 2020-12-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2753,8 +2753,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2767,13 +2767,13 @@
     },
     "defillama": {
      "first": "2025-07-16",
-     "last": "2026-12-06",
-     "days": 509,
+     "last": "2026-12-07",
+     "days": 510,
      "missing": 0,
      "series": [
-      "protocol the-graph: fees 2022-12-15 to 2026-12-06",
-      "protocol the-graph: revenue 2022-12-15 to 2026-12-06",
-      "protocol the-graph: money locked 2025-07-16 to 2026-12-06"
+      "protocol the-graph: fees 2022-12-15 to 2026-12-07",
+      "protocol the-graph: revenue 2022-12-15 to 2026-12-07",
+      "protocol the-graph: money locked 2025-07-16 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2783,12 +2783,12 @@
     },
     "github": {
      "first": "2018-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 104,
      "missing": 0,
      "series": [
       "commits per month, 104 months, 2018-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2805,14 +2805,14 @@
    "sources": {
     "exchange": {
      "first": "2023-11-20",
-     "last": "2026-12-06",
-     "days": 1113,
+     "last": "2026-12-07",
+     "days": 1114,
      "missing": 0,
      "series": [
-      "gate PYTH_USDT 2023-11-20 to 2026-12-06",
+      "gate PYTH_USDT 2023-11-20 to 2026-12-07",
       "binance-spot PYTHBTC 2024-02-02 to 2026-05-15",
-      "binance-spot PYTHUSDT 2024-02-02 to 2026-12-06",
-      "coinbase PYTH-USD 2025-02-20 to 2026-12-06"
+      "binance-spot PYTHUSDT 2024-02-02 to 2026-12-07",
+      "coinbase PYTH-USD 2025-02-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -2822,8 +2822,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2836,13 +2836,13 @@
     },
     "defillama": {
      "first": "2024-01-23",
-     "last": "2026-12-06",
-     "days": 1049,
+     "last": "2026-12-08",
+     "days": 1051,
      "missing": 0,
      "series": [
-      "protocol pyth: fees 2025-06-19 to 2026-12-06",
-      "protocol pyth: revenue 2025-06-19 to 2026-12-06",
-      "protocol pyth: money locked 2024-01-23 to 2026-12-06"
+      "protocol pyth: fees 2025-06-19 to 2026-12-07",
+      "protocol pyth: revenue 2025-06-19 to 2026-12-07",
+      "protocol pyth: money locked 2024-01-23 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2852,12 +2852,12 @@
     },
     "github": {
      "first": "2020-07-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 77,
      "missing": 0,
      "series": [
       "commits per month, 77 months, 2020-07 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2874,14 +2874,14 @@
    "sources": {
     "exchange": {
      "first": "2021-02-03",
-     "last": "2026-12-06",
-     "days": 2133,
+     "last": "2026-12-07",
+     "days": 2134,
      "missing": 950,
      "series": [
-      "gate QNT_USDT 2021-02-03 to 2026-12-06",
-      "coinbase QNT-USD 2021-06-24 to 2026-12-06",
+      "gate QNT_USDT 2021-02-03 to 2026-12-07",
+      "coinbase QNT-USD 2021-06-24 to 2026-12-07",
       "binance-spot QNTBTC 2021-07-29 to 2026-08-07",
-      "binance-spot QNTUSDT 2021-07-29 to 2026-12-06"
+      "binance-spot QNTUSDT 2021-07-29 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2893,8 +2893,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2941,14 +2941,14 @@
    "sources": {
     "exchange": {
      "first": "2020-12-04",
-     "last": "2026-12-06",
-     "days": 2193,
+     "last": "2026-12-07",
+     "days": 2194,
      "missing": 5,
      "series": [
-      "gate API3_USDT 2020-12-04 to 2026-12-06",
-      "coinbase API3-USD 2021-12-09 to 2026-12-06",
+      "gate API3_USDT 2020-12-04 to 2026-12-07",
+      "coinbase API3-USD 2021-12-09 to 2026-12-07",
       "binance-spot API3BTC 2022-01-21 to 2026-01-16",
-      "binance-spot API3USDT 2022-01-21 to 2026-12-06"
+      "binance-spot API3USDT 2022-01-21 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -2960,8 +2960,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -2974,13 +2974,13 @@
     },
     "defillama": {
      "first": "2022-02-01",
-     "last": "2026-12-07",
-     "days": 1768,
+     "last": "2026-12-08",
+     "days": 1769,
      "missing": 3,
      "series": [
-      "protocol api3: fees 2025-12-30 to 2026-12-06",
-      "protocol api3: revenue 2025-12-30 to 2026-12-06",
-      "protocol api3: money locked 2022-02-01 to 2026-12-07"
+      "protocol api3: fees 2025-12-30 to 2026-12-07",
+      "protocol api3: revenue 2025-12-30 to 2026-12-07",
+      "protocol api3: money locked 2022-02-01 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -2990,12 +2990,12 @@
     },
     "github": {
      "first": "2020-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 78,
      "missing": 0,
      "series": [
       "commits per month, 78 months, 2020-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3012,14 +3012,14 @@
    "sources": {
     "exchange": {
      "first": "2017-10-23",
-     "last": "2026-12-06",
-     "days": 3332,
+     "last": "2026-12-07",
+     "days": 3333,
      "missing": 295,
      "series": [
-      "gate DOGE_USDT 2017-10-23 to 2026-12-06",
-      "binance-spot DOGEBTC 2019-07-05 to 2026-12-06",
-      "binance-spot DOGEUSDT 2019-07-05 to 2026-12-06",
-      "coinbase DOGE-USD 2021-06-03 to 2026-12-06"
+      "gate DOGE_USDT 2017-10-23 to 2026-12-07",
+      "binance-spot DOGEBTC 2019-07-05 to 2026-12-07",
+      "binance-spot DOGEUSDT 2019-07-05 to 2026-12-07",
+      "coinbase DOGE-USD 2021-06-03 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -3031,8 +3031,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3045,13 +3045,13 @@
     },
     "defillama": {
      "first": "2022-05-18",
-     "last": "2026-12-07",
-     "days": 1665,
+     "last": "2026-12-08",
+     "days": 1666,
      "missing": 0,
      "series": [
-      "chain Doge: fees 2014-01-23 to 2026-12-05",
-      "chain Doge: revenue 2025-10-28 to 2026-12-05",
-      "chain Doge: money locked 2022-05-18 to 2026-12-07"
+      "chain Doge: fees 2014-01-23 to 2026-12-06",
+      "chain Doge: revenue 2025-10-28 to 2026-12-06",
+      "chain Doge: money locked 2022-05-18 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3061,12 +3061,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3083,13 +3083,13 @@
    "sources": {
     "exchange": {
      "first": "2021-04-17",
-     "last": "2026-12-06",
-     "days": 2060,
+     "last": "2026-12-07",
+     "days": 2061,
      "missing": 259,
      "series": [
-      "gate SHIB_USDT 2021-04-17 to 2026-12-06",
-      "binance-spot SHIBUSDT 2021-05-10 to 2026-12-06",
-      "coinbase SHIB-USD 2021-09-09 to 2026-12-06"
+      "gate SHIB_USDT 2021-04-17 to 2026-12-07",
+      "binance-spot SHIBUSDT 2021-05-10 to 2026-12-07",
+      "coinbase SHIB-USD 2021-09-09 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -3101,8 +3101,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3149,13 +3149,13 @@
    "sources": {
     "exchange": {
      "first": "2023-04-19",
-     "last": "2026-12-06",
-     "days": 1328,
+     "last": "2026-12-07",
+     "days": 1329,
      "missing": 1,
      "series": [
-      "gate PEPE_USDT 2023-04-19 to 2026-12-06",
-      "binance-spot PEPEUSDT 2023-05-05 to 2026-12-06",
-      "coinbase PEPE-USD 2024-11-13 to 2026-12-06"
+      "gate PEPE_USDT 2023-04-19 to 2026-12-07",
+      "binance-spot PEPEUSDT 2023-05-05 to 2026-12-07",
+      "coinbase PEPE-USD 2024-11-13 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3165,8 +3165,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3210,13 +3210,13 @@
    "sources": {
     "exchange": {
      "first": "2023-01-04",
-     "last": "2026-12-06",
-     "days": 1433,
+     "last": "2026-12-07",
+     "days": 1434,
      "missing": 6,
      "series": [
-      "gate BONK_USDT 2023-01-04 to 2026-12-06",
-      "coinbase BONK-USD 2023-12-14 to 2026-12-06",
-      "binance-spot BONKUSDT 2023-12-15 to 2026-12-06"
+      "gate BONK_USDT 2023-01-04 to 2026-12-07",
+      "coinbase BONK-USD 2023-12-14 to 2026-12-07",
+      "binance-spot BONKUSDT 2023-12-15 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3226,8 +3226,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3240,13 +3240,13 @@
     },
     "defillama": {
      "first": "2023-04-13",
-     "last": "2026-12-07",
-     "days": 1335,
+     "last": "2026-12-08",
+     "days": 1336,
      "missing": 0,
      "series": [
-      "protocol bonk.fun: fees 2023-08-23 to 2026-12-06",
-      "protocol bonk.fun: revenue 2023-08-23 to 2026-12-06",
-      "protocol bonk.fun: money locked 2023-04-13 to 2026-12-07"
+      "protocol bonk.fun: fees 2023-08-23 to 2026-12-07",
+      "protocol bonk.fun: revenue 2023-08-23 to 2026-12-07",
+      "protocol bonk.fun: money locked 2023-04-13 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3275,14 +3275,14 @@
    "sources": {
     "exchange": {
      "first": "2023-12-23",
-     "last": "2026-12-06",
-     "days": 1080,
+     "last": "2026-12-07",
+     "days": 1081,
      "missing": 10,
      "series": [
-      "gate WIF_USDT 2023-12-23 to 2026-12-06",
+      "gate WIF_USDT 2023-12-23 to 2026-12-07",
       "binance-spot WIFBTC 2024-03-05 to 2026-04-24",
-      "binance-spot WIFUSDT 2024-03-05 to 2026-12-06",
-      "coinbase WIF-USD 2024-11-13 to 2026-12-06"
+      "binance-spot WIFUSDT 2024-03-05 to 2026-12-07",
+      "coinbase WIF-USD 2024-11-13 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3292,8 +3292,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3337,13 +3337,13 @@
    "sources": {
     "exchange": {
      "first": "2021-09-16",
-     "last": "2026-12-06",
-     "days": 1908,
+     "last": "2026-12-07",
+     "days": 1909,
      "missing": 80,
      "series": [
-      "gate FLOKI_USDT 2021-09-16 to 2026-12-06",
-      "binance-spot FLOKIUSDT 2023-05-05 to 2026-12-06",
-      "coinbase FLOKI-USD 2024-11-21 to 2026-12-06"
+      "gate FLOKI_USDT 2021-09-16 to 2026-12-07",
+      "binance-spot FLOKIUSDT 2023-05-05 to 2026-12-07",
+      "coinbase FLOKI-USD 2024-11-21 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3353,8 +3353,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3379,12 +3379,12 @@
     },
     "github": {
      "first": "2021-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 62,
      "missing": 0,
      "series": [
       "commits per month, 62 months, 2021-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3401,13 +3401,13 @@
    "sources": {
     "exchange": {
      "first": "2020-08-14",
-     "last": "2026-12-06",
-     "days": 2306,
+     "last": "2026-12-07",
+     "days": 2307,
      "missing": 0,
      "series": [
       "binance-spot SANDBTC 2020-08-14 to 2026-03-27",
-      "binance-spot SANDUSDT 2020-08-14 to 2026-12-06",
-      "coinbase SAND-USD 2022-05-26 to 2026-12-06"
+      "binance-spot SANDUSDT 2020-08-14 to 2026-12-07",
+      "coinbase SAND-USD 2022-05-26 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3417,8 +3417,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3431,11 +3431,11 @@
     },
     "defillama": {
      "first": "2021-12-21",
-     "last": "2026-12-07",
-     "days": 1813,
+     "last": "2026-12-08",
+     "days": 1814,
      "missing": 0,
      "series": [
-      "protocol the-sandbox: money locked 2021-12-21 to 2026-12-07"
+      "protocol the-sandbox: money locked 2021-12-21 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3445,12 +3445,12 @@
     },
     "github": {
      "first": "2019-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 87,
      "missing": 0,
      "series": [
       "commits per month, 87 months, 2019-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3467,14 +3467,14 @@
    "sources": {
     "exchange": {
      "first": "2017-11-24",
-     "last": "2026-12-06",
-     "days": 3300,
+     "last": "2026-12-07",
+     "days": 3301,
      "missing": 27,
      "series": [
       "binance-spot MANABTC 2017-11-24 to 2026-02-13",
-      "gate MANA_USDT 2017-12-06 to 2026-12-06",
-      "binance-spot MANAUSDT 2020-08-06 to 2026-12-06",
-      "coinbase MANA-USD 2021-04-20 to 2026-12-06"
+      "gate MANA_USDT 2017-12-06 to 2026-12-07",
+      "binance-spot MANAUSDT 2020-08-06 to 2026-12-07",
+      "coinbase MANA-USD 2021-04-20 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -3486,8 +3486,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3512,12 +3512,12 @@
     },
     "github": {
      "first": "2019-12-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 84,
      "missing": 0,
      "series": [
       "commits per month, 84 months, 2019-12 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3534,13 +3534,13 @@
    "sources": {
     "exchange": {
      "first": "2020-11-04",
-     "last": "2026-12-06",
-     "days": 2224,
+     "last": "2026-12-07",
+     "days": 2225,
      "missing": 0,
      "series": [
       "binance-spot AXSBTC 2020-11-04 to 2026-05-15",
-      "binance-spot AXSUSDT 2020-11-04 to 2026-12-06",
-      "coinbase AXS-USD 2021-08-12 to 2026-12-06"
+      "binance-spot AXSUSDT 2020-11-04 to 2026-12-07",
+      "coinbase AXS-USD 2021-08-12 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3550,8 +3550,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3564,12 +3564,12 @@
     },
     "defillama": {
      "first": "2018-03-26",
-     "last": "2026-12-05",
-     "days": 3177,
+     "last": "2026-12-06",
+     "days": 3178,
      "missing": 0,
      "series": [
-      "protocol axie-infinity: fees 2018-03-26 to 2026-12-05",
-      "protocol axie-infinity: revenue 2018-03-26 to 2026-12-05"
+      "protocol axie-infinity: fees 2018-03-26 to 2026-12-06",
+      "protocol axie-infinity: revenue 2018-03-26 to 2026-12-06"
      ],
      "left_out": 0,
      "notes": [],
@@ -3601,18 +3601,18 @@
    "sources": {
     "exchange": {
      "first": "2021-08-12",
-     "last": "2026-12-06",
-     "days": 1942,
+     "last": "2026-12-07",
+     "days": 1943,
      "missing": 331,
      "series": [
-      "gate GALA_USDT 2021-08-12 to 2026-12-06",
+      "gate GALA_USDT 2021-08-12 to 2026-12-07",
       "binance-spot GALABTC 2021-09-13 to 2025-10-24",
-      "binance-spot GALAUSDT 2021-09-13 to 2026-12-06",
+      "binance-spot GALAUSDT 2021-09-13 to 2026-12-07",
       "coinbase GALA-USD 2021-11-16 to 2023-05-12"
      ],
-     "left_out": 404,
+     "left_out": 406,
      "notes": [
-      "coinbase GALA-USD: 403 days with no trading (2024-03-08 to 2026-12-05), the exchange repeated its last price; counted as missing, not as prices",
+      "coinbase GALA-USD: 405 days with no trading (2024-03-08 to 2026-12-07), the exchange repeated its last price; counted as missing, not as prices",
       "gate GALA_USDT: 1 day with no trading (2021-08-31 to 2021-08-31), the exchange repeated its last price; counted as missing, not as prices"
      ],
      "first_traded": "2020-09-16",
@@ -3621,8 +3621,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3635,11 +3635,11 @@
     },
     "defillama": {
      "first": "2025-09-05",
-     "last": "2026-12-07",
-     "days": 459,
+     "last": "2026-12-08",
+     "days": 460,
      "missing": 0,
      "series": [
-      "chain Gala: money locked 2025-09-05 to 2026-12-07"
+      "chain Gala: money locked 2025-09-05 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3649,12 +3649,12 @@
     },
     "github": {
      "first": "2024-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 35,
      "missing": 0,
      "series": [
       "commits per month, 35 months, 2024-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3671,13 +3671,13 @@
    "sources": {
     "exchange": {
      "first": "2021-05-10",
-     "last": "2026-12-06",
-     "days": 2037,
+     "last": "2026-12-07",
+     "days": 2038,
      "missing": 0,
      "series": [
-      "coinbase ICP-USD 2021-05-10 to 2026-12-06",
+      "coinbase ICP-USD 2021-05-10 to 2026-12-07",
       "binance-spot ICPBTC 2021-05-11 to 2026-10-30",
-      "binance-spot ICPUSDT 2021-05-11 to 2026-12-06"
+      "binance-spot ICPUSDT 2021-05-11 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3687,8 +3687,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3701,14 +3701,14 @@
     },
     "defillama": {
      "first": "2022-06-30",
-     "last": "2026-12-07",
-     "days": 1622,
+     "last": "2026-12-08",
+     "days": 1623,
      "missing": 0,
      "series": [
-      "chain ICP: fees 2023-05-09 to 2026-12-05",
-      "chain ICP: revenue 2023-05-09 to 2026-12-05",
-      "chain ICP: stablecoins 2024-06-01 to 2026-12-07",
-      "chain ICP: money locked 2022-06-30 to 2026-12-07"
+      "chain ICP: fees 2023-05-09 to 2026-12-06",
+      "chain ICP: revenue 2023-05-09 to 2026-12-06",
+      "chain ICP: stablecoins 2024-06-01 to 2026-12-08",
+      "chain ICP: money locked 2022-06-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3718,12 +3718,12 @@
     },
     "github": {
      "first": "2021-05-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 67,
      "missing": 0,
      "series": [
       "commits per month, 67 months, 2021-05 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3740,13 +3740,13 @@
    "sources": {
     "exchange": {
      "first": "2024-08-08",
-     "last": "2026-12-06",
-     "days": 851,
+     "last": "2026-12-07",
+     "days": 852,
      "missing": 1077,
      "series": [
       "binance-spot TONBTC 2024-08-08 to 2026-01-27",
       "binance-spot TONUSDT 2024-08-08 to 2026-06-30",
-      "coinbase TON-USD 2025-11-18 to 2026-12-06"
+      "coinbase TON-USD 2025-11-18 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3756,8 +3756,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3770,14 +3770,14 @@
     },
     "defillama": {
      "first": "2022-12-06",
-     "last": "2026-12-07",
-     "days": 1463,
+     "last": "2026-12-08",
+     "days": 1464,
      "missing": 0,
      "series": [
-      "chain TON: fees 2024-09-24 to 2026-12-05",
-      "chain TON: revenue 2024-09-24 to 2026-12-05",
-      "chain TON: stablecoins 2024-06-04 to 2026-12-07",
-      "chain TON: money locked 2022-12-06 to 2026-12-07"
+      "chain TON: fees 2024-09-24 to 2026-12-06",
+      "chain TON: revenue 2024-09-24 to 2026-12-06",
+      "chain TON: stablecoins 2024-06-04 to 2026-12-08",
+      "chain TON: money locked 2022-12-06 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3787,12 +3787,12 @@
     },
     "github": {
      "first": "2019-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 87,
      "missing": 0,
      "series": [
       "commits per month, 87 months, 2019-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3809,14 +3809,14 @@
    "sources": {
     "exchange": {
      "first": "2019-04-23",
-     "last": "2026-12-06",
-     "days": 2785,
+     "last": "2026-12-07",
+     "days": 2786,
      "missing": 59,
      "series": [
-      "gate ATOM_USDT 2019-04-23 to 2026-12-06",
+      "gate ATOM_USDT 2019-04-23 to 2026-12-07",
       "binance-spot ATOMBTC 2019-04-29 to 2026-10-30",
-      "binance-spot ATOMUSDT 2019-04-29 to 2026-12-06",
-      "coinbase ATOM-USD 2020-01-14 to 2026-12-06"
+      "binance-spot ATOMUSDT 2019-04-29 to 2026-12-07",
+      "coinbase ATOM-USD 2020-01-14 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -3828,8 +3828,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3842,13 +3842,13 @@
     },
     "defillama": {
      "first": "2021-11-19",
-     "last": "2026-12-07",
-     "days": 1845,
+     "last": "2026-12-08",
+     "days": 1846,
      "missing": 0,
      "series": [
-      "chain CosmosHub: fees 2025-05-04 to 2026-12-06",
-      "chain CosmosHub: revenue 2025-05-04 to 2026-12-06",
-      "chain CosmosHub: money locked 2021-11-19 to 2026-12-07"
+      "chain CosmosHub: fees 2025-05-04 to 2026-12-07",
+      "chain CosmosHub: revenue 2025-05-04 to 2026-12-07",
+      "chain CosmosHub: money locked 2021-11-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3858,12 +3858,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 210,
      "missing": 0,
      "series": [
       "commits per month, 210 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3880,13 +3880,13 @@
    "sources": {
     "exchange": {
      "first": "2020-08-18",
-     "last": "2026-12-06",
-     "days": 2302,
+     "last": "2026-12-07",
+     "days": 2303,
      "missing": 0,
      "series": [
-      "binance-spot DOTBTC 2020-08-18 to 2026-12-06",
-      "binance-spot DOTUSDT 2020-08-18 to 2026-12-06",
-      "coinbase DOT-USD 2021-06-16 to 2026-12-06"
+      "binance-spot DOTBTC 2020-08-18 to 2026-12-07",
+      "binance-spot DOTUSDT 2020-08-18 to 2026-12-07",
+      "coinbase DOT-USD 2021-06-16 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -3896,8 +3896,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3922,12 +3922,12 @@
     },
     "github": {
      "first": "2017-11-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 109,
      "missing": 0,
      "series": [
       "commits per month, 109 months, 2017-11 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3944,14 +3944,14 @@
    "sources": {
     "exchange": {
      "first": "2019-09-29",
-     "last": "2026-12-06",
-     "days": 2626,
+     "last": "2026-12-07",
+     "days": 2627,
      "missing": 12,
      "series": [
-      "binance-spot HBARBTC 2019-09-29 to 2026-12-06",
-      "binance-spot HBARUSDT 2019-09-29 to 2026-12-06",
-      "gate HBAR_USDT 2020-02-14 to 2026-12-06",
-      "coinbase HBAR-USD 2022-10-13 to 2026-12-06"
+      "binance-spot HBARBTC 2019-09-29 to 2026-12-07",
+      "binance-spot HBARUSDT 2019-09-29 to 2026-12-07",
+      "gate HBAR_USDT 2020-02-14 to 2026-12-07",
+      "coinbase HBAR-USD 2022-10-13 to 2026-12-07"
      ],
      "left_out": 3,
      "notes": [
@@ -3963,8 +3963,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -3977,14 +3977,14 @@
     },
     "defillama": {
      "first": "2022-04-17",
-     "last": "2026-12-07",
-     "days": 1696,
+     "last": "2026-12-08",
+     "days": 1697,
      "missing": 0,
      "series": [
-      "chain Hedera: fees 2024-09-23 to 2026-12-06",
-      "chain Hedera: revenue 2024-09-23 to 2026-12-06",
-      "chain Hedera: stablecoins 2022-05-12 to 2026-12-07",
-      "chain Hedera: money locked 2022-04-17 to 2026-12-07"
+      "chain Hedera: fees 2024-09-23 to 2026-12-07",
+      "chain Hedera: revenue 2024-09-23 to 2026-12-07",
+      "chain Hedera: stablecoins 2022-05-12 to 2026-12-08",
+      "chain Hedera: money locked 2022-04-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -3994,12 +3994,12 @@
     },
     "github": {
      "first": "2017-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 188,
      "missing": 0,
      "series": [
       "commits per month, 188 months, 2017-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4016,13 +4016,13 @@
    "sources": {
     "exchange": {
      "first": "2017-07-14",
-     "last": "2026-12-06",
-     "days": 3433,
+     "last": "2026-12-07",
+     "days": 3434,
      "missing": 0,
      "series": [
-      "binance-spot BNBBTC 2017-07-14 to 2026-12-06",
-      "binance-spot BNBUSDT 2017-11-06 to 2026-12-06",
-      "coinbase BNB-USD 2025-10-22 to 2026-12-06"
+      "binance-spot BNBBTC 2017-07-14 to 2026-12-07",
+      "binance-spot BNBUSDT 2017-11-06 to 2026-12-07",
+      "coinbase BNB-USD 2025-10-22 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4032,8 +4032,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4046,14 +4046,14 @@
     },
     "defillama": {
      "first": "2020-10-30",
-     "last": "2026-12-07",
-     "days": 2230,
+     "last": "2026-12-08",
+     "days": 2231,
      "missing": 0,
      "series": [
-      "chain BSC: fees 2020-08-30 to 2026-12-05",
-      "chain BSC: revenue 2020-08-30 to 2026-12-05",
-      "chain BSC: stablecoins 2020-08-29 to 2026-12-07",
-      "chain BSC: money locked 2020-10-30 to 2026-12-07"
+      "chain BSC: fees 2020-08-30 to 2026-12-06",
+      "chain BSC: revenue 2020-08-30 to 2026-12-06",
+      "chain BSC: stablecoins 2020-08-29 to 2026-12-08",
+      "chain BSC: money locked 2020-10-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4063,12 +4063,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 191,
      "missing": 0,
      "series": [
       "commits per month, 191 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4085,13 +4085,13 @@
    "sources": {
     "exchange": {
      "first": "2024-10-18",
-     "last": "2026-12-06",
-     "days": 780,
+     "last": "2026-12-07",
+     "days": 781,
      "missing": 0,
      "series": [
-      "gate HYPE_USDT 2024-10-18 to 2026-12-06",
-      "coinbase HYPE-USD 2026-02-05 to 2026-12-06",
-      "binance-spot HYPEUSDT 2026-09-24 to 2026-12-06"
+      "gate HYPE_USDT 2024-10-18 to 2026-12-07",
+      "coinbase HYPE-USD 2026-02-05 to 2026-12-07",
+      "binance-spot HYPEUSDT 2026-09-24 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4101,8 +4101,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4115,15 +4115,15 @@
     },
     "defillama": {
      "first": "2024-10-10",
-     "last": "2026-12-07",
-     "days": 789,
+     "last": "2026-12-08",
+     "days": 790,
      "missing": 0,
      "series": [
-      "chain Hyperliquid L1: stablecoins 2024-12-01 to 2026-12-07",
-      "chain Hyperliquid L1: money locked 2024-10-10 to 2026-12-07",
-      "protocol hyperliquid: fees 2024-12-23 to 2026-12-05",
-      "protocol hyperliquid: revenue 2024-12-23 to 2026-12-05",
-      "protocol hyperliquid: money locked 2023-06-09 to 2026-12-07"
+      "chain Hyperliquid L1: stablecoins 2024-12-01 to 2026-12-08",
+      "chain Hyperliquid L1: money locked 2024-10-10 to 2026-12-08",
+      "protocol hyperliquid: fees 2024-12-23 to 2026-12-06",
+      "protocol hyperliquid: revenue 2024-12-23 to 2026-12-06",
+      "protocol hyperliquid: money locked 2023-06-09 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4152,12 +4152,12 @@
    "sources": {
     "exchange": {
      "first": "2019-06-12",
-     "last": "2026-12-06",
-     "days": 2735,
+     "last": "2026-12-07",
+     "days": 2736,
      "missing": 23,
      "series": [
-      "gate LEO_USDT 2019-06-12 to 2026-12-06",
-      "okx LEO-USDT 2020-01-01 to 2026-12-06"
+      "gate LEO_USDT 2019-06-12 to 2026-12-07",
+      "okx LEO-USDT 2020-01-01 to 2026-12-07"
      ],
      "left_out": 3,
      "notes": [
@@ -4170,8 +4170,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4233,8 +4233,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4259,12 +4259,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4281,14 +4281,14 @@
    "sources": {
     "exchange": {
      "first": "2017-10-12",
-     "last": "2026-12-06",
-     "days": 3343,
+     "last": "2026-12-07",
+     "days": 3344,
      "missing": 284,
      "series": [
-      "gate ZEC_USDT 2017-10-12 to 2026-12-06",
-      "binance-spot ZECBTC 2017-11-14 to 2026-12-06",
-      "binance-spot ZECUSDT 2019-03-21 to 2026-12-06",
-      "coinbase ZEC-USD 2020-12-08 to 2026-12-06"
+      "gate ZEC_USDT 2017-10-12 to 2026-12-07",
+      "binance-spot ZECBTC 2017-11-14 to 2026-12-07",
+      "binance-spot ZECUSDT 2019-03-21 to 2026-12-07",
+      "coinbase ZEC-USD 2020-12-08 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -4300,8 +4300,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4314,13 +4314,13 @@
     },
     "defillama": {
      "first": "2025-12-04",
-     "last": "2026-12-07",
-     "days": 369,
+     "last": "2026-12-08",
+     "days": 370,
      "missing": 0,
      "series": [
-      "chain Zcash: fees 2016-12-23 to 2026-12-05",
-      "chain Zcash: revenue 2016-12-23 to 2026-12-05",
-      "chain Zcash: money locked 2025-12-04 to 2026-12-07"
+      "chain Zcash: fees 2016-12-23 to 2026-12-06",
+      "chain Zcash: revenue 2016-12-23 to 2026-12-06",
+      "chain Zcash: money locked 2025-12-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4330,12 +4330,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 206,
      "missing": 0,
      "series": [
       "commits per month, 206 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4352,14 +4352,14 @@
    "sources": {
     "exchange": {
      "first": "2023-09-05",
-     "last": "2026-12-06",
-     "days": 1189,
+     "last": "2026-12-07",
+     "days": 1190,
      "missing": 201,
      "series": [
-      "gate TAO_USDT 2023-09-05 to 2026-12-06",
+      "gate TAO_USDT 2023-09-05 to 2026-12-07",
       "binance-spot TAOBTC 2024-04-11 to 2026-10-30",
-      "binance-spot TAOUSDT 2024-04-11 to 2026-12-06",
-      "coinbase TAO-USD 2025-02-20 to 2026-12-06"
+      "binance-spot TAOUSDT 2024-04-11 to 2026-12-07",
+      "coinbase TAO-USD 2025-02-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4369,8 +4369,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4383,12 +4383,12 @@
     },
     "defillama": {
      "first": "2025-11-04",
-     "last": "2026-12-07",
-     "days": 399,
+     "last": "2026-12-08",
+     "days": 400,
      "missing": 0,
      "series": [
-      "chain Bittensor EVM: stablecoins 2026-07-07 to 2026-12-07",
-      "chain Bittensor EVM: money locked 2025-11-04 to 2026-12-07"
+      "chain Bittensor EVM: stablecoins 2026-07-07 to 2026-12-08",
+      "chain Bittensor EVM: money locked 2025-11-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4398,12 +4398,12 @@
     },
     "github": {
      "first": "2020-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 122,
      "missing": 0,
      "series": [
       "commits per month, 122 months, 2020-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4420,13 +4420,13 @@
    "sources": {
     "exchange": {
      "first": "2024-04-02",
-     "last": "2026-12-06",
-     "days": 979,
+     "last": "2026-12-07",
+     "days": 980,
      "missing": 0,
      "series": [
       "binance-spot ENABTC 2024-04-02 to 2026-05-08",
-      "binance-spot ENAUSDT 2024-04-02 to 2026-12-06",
-      "coinbase ENA-USD 2025-06-05 to 2026-12-06"
+      "binance-spot ENAUSDT 2024-04-02 to 2026-12-07",
+      "coinbase ENA-USD 2025-06-05 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4436,8 +4436,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4450,13 +4450,13 @@
     },
     "defillama": {
      "first": "2023-12-14",
-     "last": "2026-12-07",
-     "days": 1090,
+     "last": "2026-12-08",
+     "days": 1091,
      "missing": 0,
      "series": [
-      "protocol ethena: fees 2023-11-27 to 2026-12-06",
-      "protocol ethena: revenue 2023-11-27 to 2026-12-06",
-      "protocol ethena: money locked 2023-12-14 to 2026-12-07"
+      "protocol ethena: fees 2023-11-27 to 2026-12-07",
+      "protocol ethena: revenue 2023-11-27 to 2026-12-07",
+      "protocol ethena: money locked 2023-12-14 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4485,14 +4485,14 @@
    "sources": {
     "exchange": {
      "first": "2017-10-12",
-     "last": "2026-12-06",
-     "days": 3343,
+     "last": "2026-12-07",
+     "days": 3344,
      "missing": 284,
      "series": [
       "binance-spot ETCBTC 2017-10-12 to 2026-10-30",
-      "gate ETC_USDT 2017-10-12 to 2026-12-06",
-      "binance-spot ETCUSDT 2018-06-12 to 2026-12-06",
-      "coinbase ETC-USD 2018-08-08 to 2026-12-06"
+      "gate ETC_USDT 2017-10-12 to 2026-12-07",
+      "binance-spot ETCUSDT 2018-06-12 to 2026-12-07",
+      "coinbase ETC-USD 2018-08-08 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -4504,8 +4504,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4518,13 +4518,13 @@
     },
     "defillama": {
      "first": "2022-03-28",
-     "last": "2026-12-07",
-     "days": 1716,
+     "last": "2026-12-08",
+     "days": 1717,
      "missing": 0,
      "series": [
-      "chain EthereumClassic: fees 2022-05-15 to 2026-12-05",
-      "chain EthereumClassic: stablecoins 2022-08-15 to 2026-12-07",
-      "chain EthereumClassic: money locked 2022-03-28 to 2026-12-07"
+      "chain EthereumClassic: fees 2022-05-15 to 2026-12-06",
+      "chain EthereumClassic: stablecoins 2022-08-15 to 2026-12-08",
+      "chain EthereumClassic: money locked 2022-03-28 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4534,12 +4534,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 237,
      "missing": 0,
      "series": [
       "commits per month, 237 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4556,11 +4556,11 @@
    "sources": {
     "exchange": {
      "first": "2023-03-21",
-     "last": "2026-12-06",
-     "days": 1357,
+     "last": "2026-12-07",
+     "days": 1358,
      "missing": 300,
      "series": [
-      "gate KAS_USDT 2023-03-21 to 2026-12-06"
+      "gate KAS_USDT 2023-03-21 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4570,8 +4570,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4584,11 +4584,11 @@
     },
     "defillama": {
      "first": "2026-11-20",
-     "last": "2026-12-07",
-     "days": 18,
+     "last": "2026-12-08",
+     "days": 19,
      "missing": 0,
      "series": [
-      "chain Kaspa: money locked 2026-11-20 to 2026-12-07"
+      "chain Kaspa: money locked 2026-11-20 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4598,12 +4598,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 168,
      "missing": 0,
      "series": [
       "commits per month, 168 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4620,12 +4620,12 @@
    "sources": {
     "exchange": {
      "first": "2019-09-17",
-     "last": "2026-12-06",
-     "days": 2611,
+     "last": "2026-12-07",
+     "days": 2612,
      "missing": 286,
      "series": [
-      "gate CRO_USDT 2019-09-17 to 2026-12-06",
-      "coinbase CRO-USD 2021-11-03 to 2026-12-06"
+      "gate CRO_USDT 2019-09-17 to 2026-12-07",
+      "coinbase CRO-USD 2021-11-03 to 2026-12-07"
      ],
      "left_out": 27,
      "notes": [
@@ -4637,8 +4637,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4651,14 +4651,14 @@
     },
     "defillama": {
      "first": "2021-11-11",
-     "last": "2026-12-07",
-     "days": 1853,
+     "last": "2026-12-08",
+     "days": 1854,
      "missing": 0,
      "series": [
-      "chain Cronos: stablecoins 2022-06-02 to 2026-12-07",
-      "chain Cronos: money locked 2021-11-11 to 2026-12-07",
-      "protocol defi-swap: fees 2021-09-22 to 2026-12-06",
-      "protocol defi-swap: money locked 2021-03-19 to 2026-12-07"
+      "chain Cronos: stablecoins 2022-06-02 to 2026-12-08",
+      "chain Cronos: money locked 2021-11-11 to 2026-12-08",
+      "protocol defi-swap: fees 2021-09-22 to 2026-12-07",
+      "protocol defi-swap: money locked 2021-03-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4668,12 +4668,12 @@
     },
     "github": {
      "first": "2020-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 75,
      "missing": 0,
      "series": [
       "commits per month, 75 months, 2020-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4690,11 +4690,11 @@
    "sources": {
     "exchange": {
      "first": "2018-03-23",
-     "last": "2026-12-06",
-     "days": 3181,
+     "last": "2026-12-07",
+     "days": 3182,
      "missing": 0,
      "series": [
-      "okx OKB-USDT 2018-03-23 to 2026-12-06"
+      "okx OKB-USDT 2018-03-23 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4704,8 +4704,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4718,14 +4718,14 @@
     },
     "defillama": {
      "first": "2024-04-22",
-     "last": "2026-12-07",
-     "days": 960,
+     "last": "2026-12-08",
+     "days": 961,
      "missing": 0,
      "series": [
-      "chain X Layer: fees 2024-12-15 to 2026-12-05",
-      "chain X Layer: revenue 2026-08-07 to 2026-12-05",
-      "chain X Layer: stablecoins 2024-12-28 to 2026-12-07",
-      "chain X Layer: money locked 2024-04-22 to 2026-12-07"
+      "chain X Layer: fees 2024-12-15 to 2026-12-06",
+      "chain X Layer: revenue 2026-08-07 to 2026-12-06",
+      "chain X Layer: stablecoins 2024-12-28 to 2026-12-08",
+      "chain X Layer: money locked 2024-04-22 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4766,8 +4766,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4780,14 +4780,14 @@
     },
     "defillama": {
      "first": "2024-10-30",
-     "last": "2026-12-07",
-     "days": 769,
+     "last": "2026-12-08",
+     "days": 770,
      "missing": 0,
      "series": [
-      "chain Morph: fees 2024-10-30 to 2026-12-06",
-      "chain Morph: revenue 2024-10-30 to 2026-12-06",
-      "chain Morph: stablecoins 2024-11-08 to 2026-12-07",
-      "chain Morph: money locked 2024-10-30 to 2026-12-07"
+      "chain Morph: fees 2024-10-30 to 2026-12-07",
+      "chain Morph: revenue 2024-10-30 to 2026-12-07",
+      "chain Morph: stablecoins 2024-11-08 to 2026-12-08",
+      "chain Morph: money locked 2024-10-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4819,12 +4819,12 @@
    "sources": {
     "exchange": {
      "first": "2025-09-01",
-     "last": "2026-12-06",
-     "days": 462,
+     "last": "2026-12-07",
+     "days": 463,
      "missing": 0,
      "series": [
-      "binance-spot WLFIUSDT 2025-09-01 to 2026-12-06",
-      "coinbase WLFI-USD 2025-09-01 to 2026-12-06"
+      "binance-spot WLFIUSDT 2025-09-01 to 2026-12-07",
+      "coinbase WLFI-USD 2025-09-01 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4834,8 +4834,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4848,12 +4848,12 @@
     },
     "defillama": {
      "first": "2025-06-07",
-     "last": "2026-12-05",
-     "days": 547,
+     "last": "2026-12-06",
+     "days": 548,
      "missing": 0,
      "series": [
-      "protocol world-liberty-financial: fees 2025-06-07 to 2026-12-05",
-      "protocol world-liberty-financial: revenue 2025-06-07 to 2026-12-05"
+      "protocol world-liberty-financial: fees 2025-06-07 to 2026-12-06",
+      "protocol world-liberty-financial: revenue 2025-06-07 to 2026-12-06"
      ],
      "left_out": 0,
      "notes": [],
@@ -4885,11 +4885,11 @@
    "sources": {
     "exchange": {
      "first": "2025-02-20",
-     "last": "2026-12-06",
-     "days": 655,
+     "last": "2026-12-07",
+     "days": 656,
      "missing": 0,
      "series": [
-      "okx PI-USDT 2025-02-20 to 2026-12-06"
+      "okx PI-USDT 2025-02-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -4899,8 +4899,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4947,14 +4947,14 @@
    "sources": {
     "exchange": {
      "first": "2019-06-22",
-     "last": "2026-12-06",
-     "days": 2725,
+     "last": "2026-12-07",
+     "days": 2726,
      "missing": 1,
      "series": [
       "binance-spot ALGOBTC 2019-06-22 to 2026-07-24",
-      "binance-spot ALGOUSDT 2019-06-22 to 2026-12-06",
-      "gate ALGO_USDT 2019-06-22 to 2026-12-06",
-      "coinbase ALGO-USD 2019-08-15 to 2026-12-06"
+      "binance-spot ALGOUSDT 2019-06-22 to 2026-12-07",
+      "gate ALGO_USDT 2019-06-22 to 2026-12-07",
+      "coinbase ALGO-USD 2019-08-15 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -4966,8 +4966,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -4980,14 +4980,14 @@
     },
     "defillama": {
      "first": "2021-06-05",
-     "last": "2026-12-07",
-     "days": 2012,
+     "last": "2026-12-08",
+     "days": 2013,
      "missing": 0,
      "series": [
-      "chain Algorand: fees 2025-02-23 to 2026-12-06",
-      "chain Algorand: revenue 2025-02-23 to 2026-12-06",
-      "chain Algorand: stablecoins 2021-09-10 to 2026-12-07",
-      "chain Algorand: money locked 2021-06-05 to 2026-12-07"
+      "chain Algorand: fees 2025-02-23 to 2026-12-07",
+      "chain Algorand: revenue 2025-02-23 to 2026-12-07",
+      "chain Algorand: stablecoins 2021-09-10 to 2026-12-08",
+      "chain Algorand: money locked 2021-06-05 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -4997,12 +4997,12 @@
     },
     "github": {
      "first": "2019-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 90,
      "missing": 0,
      "series": [
       "commits per month, 90 months, 2019-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5019,13 +5019,13 @@
    "sources": {
     "exchange": {
      "first": "2018-07-25",
-     "last": "2026-12-06",
-     "days": 3057,
+     "last": "2026-12-07",
+     "days": 3058,
      "missing": 0,
      "series": [
       "binance-spot VETBTC 2018-07-25 to 2026-03-27",
-      "binance-spot VETUSDT 2018-07-25 to 2026-12-06",
-      "coinbase VET-USD 2023-09-13 to 2026-12-06"
+      "binance-spot VETUSDT 2018-07-25 to 2026-12-07",
+      "coinbase VET-USD 2023-09-13 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5035,8 +5035,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5049,12 +5049,12 @@
     },
     "defillama": {
      "first": "2021-12-02",
-     "last": "2026-12-07",
-     "days": 1832,
+     "last": "2026-12-08",
+     "days": 1833,
      "missing": 0,
      "series": [
-      "chain VeChain: stablecoins 2025-03-29 to 2026-12-07",
-      "chain VeChain: money locked 2021-12-02 to 2026-12-07"
+      "chain VeChain: stablecoins 2025-03-29 to 2026-12-08",
+      "chain VeChain: money locked 2021-12-02 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5064,12 +5064,12 @@
     },
     "github": {
      "first": "2017-11-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 109,
      "missing": 0,
      "series": [
       "commits per month, 109 months, 2017-11 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5086,13 +5086,13 @@
    "sources": {
     "exchange": {
      "first": "2023-08-15",
-     "last": "2026-12-06",
-     "days": 1210,
+     "last": "2026-12-07",
+     "days": 1211,
      "missing": 0,
      "series": [
       "binance-spot SEIBTC 2023-08-15 to 2026-07-10",
-      "binance-spot SEIUSDT 2023-08-15 to 2026-12-06",
-      "coinbase SEI-USD 2023-08-15 to 2026-12-06"
+      "binance-spot SEIUSDT 2023-08-15 to 2026-12-07",
+      "coinbase SEI-USD 2023-08-15 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5102,8 +5102,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5116,14 +5116,14 @@
     },
     "defillama": {
      "first": "2023-08-17",
-     "last": "2026-12-07",
-     "days": 1209,
+     "last": "2026-12-08",
+     "days": 1210,
      "missing": 0,
      "series": [
-      "chain Sei: fees 2024-07-10 to 2026-12-05",
-      "chain Sei: revenue 2025-08-08 to 2026-12-05",
-      "chain Sei: stablecoins 2025-02-27 to 2026-12-07",
-      "chain Sei: money locked 2023-08-17 to 2026-12-07"
+      "chain Sei: fees 2024-07-10 to 2026-12-06",
+      "chain Sei: revenue 2025-08-08 to 2026-12-06",
+      "chain Sei: stablecoins 2025-02-27 to 2026-12-08",
+      "chain Sei: money locked 2023-08-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5133,12 +5133,12 @@
     },
     "github": {
      "first": "2021-02-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 70,
      "missing": 0,
      "series": [
       "commits per month, 70 months, 2021-02 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5155,13 +5155,13 @@
    "sources": {
     "exchange": {
      "first": "2020-10-21",
-     "last": "2026-12-06",
-     "days": 2238,
+     "last": "2026-12-07",
+     "days": 2239,
      "missing": 0,
      "series": [
-      "binance-spot INJBTC 2020-10-21 to 2026-12-06",
-      "binance-spot INJUSDT 2020-10-21 to 2026-12-06",
-      "coinbase INJ-USD 2022-09-20 to 2026-12-06"
+      "binance-spot INJBTC 2020-10-21 to 2026-12-07",
+      "binance-spot INJUSDT 2020-10-21 to 2026-12-07",
+      "coinbase INJ-USD 2022-09-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5171,8 +5171,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5185,13 +5185,13 @@
     },
     "defillama": {
      "first": "2022-11-09",
-     "last": "2026-12-07",
-     "days": 1490,
+     "last": "2026-12-08",
+     "days": 1491,
      "missing": 0,
      "series": [
-      "chain Injective: stablecoins 2024-08-06 to 2026-12-07",
-      "chain Injective: money locked 2022-11-09 to 2026-12-07",
-      "protocol injective-orderbook: money locked 2022-11-09 to 2026-12-07"
+      "chain Injective: stablecoins 2024-08-06 to 2026-12-08",
+      "chain Injective: money locked 2022-11-09 to 2026-12-08",
+      "protocol injective-orderbook: money locked 2022-11-09 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5201,12 +5201,12 @@
     },
     "github": {
      "first": "2021-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 116,
      "missing": 0,
      "series": [
       "commits per month, 116 months, 2021-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5223,13 +5223,13 @@
    "sources": {
     "exchange": {
      "first": "2023-10-31",
-     "last": "2026-12-06",
-     "days": 1133,
+     "last": "2026-12-07",
+     "days": 1134,
      "missing": 0,
      "series": [
       "binance-spot TIABTC 2023-10-31 to 2026-04-17",
-      "binance-spot TIAUSDT 2023-10-31 to 2026-12-06",
-      "coinbase TIA-USD 2023-11-01 to 2026-12-06"
+      "binance-spot TIAUSDT 2023-10-31 to 2026-12-07",
+      "coinbase TIA-USD 2023-11-01 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5239,8 +5239,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5265,12 +5265,12 @@
     },
     "github": {
      "first": "2021-08-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 64,
      "missing": 0,
      "series": [
       "commits per month, 64 months, 2021-08 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5287,11 +5287,11 @@
    "sources": {
     "exchange": {
      "first": "2024-01-31",
-     "last": "2026-12-06",
-     "days": 1041,
+     "last": "2026-12-07",
+     "days": 1042,
      "missing": 0,
      "series": [
-      "binance-spot JUPUSDT 2024-01-31 to 2026-12-06"
+      "binance-spot JUPUSDT 2024-01-31 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5301,8 +5301,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5315,13 +5315,13 @@
     },
     "defillama": {
      "first": "2024-01-29",
-     "last": "2026-12-07",
-     "days": 1044,
+     "last": "2026-12-08",
+     "days": 1045,
      "missing": 0,
      "series": [
-      "protocol jupiter: fees 2022-12-16 to 2026-12-05",
-      "protocol jupiter: revenue 2022-12-16 to 2026-12-05",
-      "protocol jupiter: money locked 2024-01-29 to 2026-12-07"
+      "protocol jupiter: fees 2022-12-16 to 2026-12-06",
+      "protocol jupiter: revenue 2022-12-16 to 2026-12-06",
+      "protocol jupiter: money locked 2024-01-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5353,12 +5353,12 @@
    "sources": {
     "exchange": {
      "first": "2023-01-10",
-     "last": "2026-12-06",
-     "days": 1427,
+     "last": "2026-12-07",
+     "days": 1428,
      "missing": 0,
      "series": [
-      "gate FLR_USDT 2023-01-10 to 2026-12-06",
-      "coinbase FLR-USD 2023-04-14 to 2026-12-06"
+      "gate FLR_USDT 2023-01-10 to 2026-12-07",
+      "coinbase FLR-USD 2023-04-14 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5368,8 +5368,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5382,13 +5382,13 @@
     },
     "defillama": {
      "first": "2023-01-05",
-     "last": "2026-12-07",
-     "days": 1433,
+     "last": "2026-12-08",
+     "days": 1434,
      "missing": 0,
      "series": [
-      "chain Flare: fees 2024-09-23 to 2026-12-05",
-      "chain Flare: stablecoins 2025-04-17 to 2026-12-07",
-      "chain Flare: money locked 2023-01-05 to 2026-12-07"
+      "chain Flare: fees 2024-09-23 to 2026-12-06",
+      "chain Flare: stablecoins 2025-04-17 to 2026-12-08",
+      "chain Flare: money locked 2023-01-05 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5398,12 +5398,12 @@
     },
     "github": {
      "first": "2022-09-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 51,
      "missing": 0,
      "series": [
       "commits per month, 51 months, 2022-09 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5420,11 +5420,11 @@
    "sources": {
     "exchange": {
      "first": "2021-11-26",
-     "last": "2026-12-06",
-     "days": 1837,
+     "last": "2026-12-07",
+     "days": 1838,
      "missing": 1321,
      "series": [
-      "gate XDC_USDT 2021-11-26 to 2026-12-06"
+      "gate XDC_USDT 2021-11-26 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5434,8 +5434,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5448,14 +5448,14 @@
     },
     "defillama": {
      "first": "2021-12-19",
-     "last": "2026-12-07",
-     "days": 1815,
+     "last": "2026-12-08",
+     "days": 1816,
      "missing": 0,
      "series": [
-      "chain XDC: fees 2025-10-15 to 2026-12-06",
-      "chain XDC: revenue 2025-10-15 to 2026-12-06",
-      "chain XDC: stablecoins 2024-04-02 to 2026-12-07",
-      "chain XDC: money locked 2021-12-19 to 2026-12-07"
+      "chain XDC: fees 2025-10-15 to 2026-12-07",
+      "chain XDC: revenue 2025-10-15 to 2026-12-07",
+      "chain XDC: stablecoins 2024-04-02 to 2026-12-08",
+      "chain XDC: money locked 2021-12-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5465,12 +5465,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5487,13 +5487,13 @@
    "sources": {
     "exchange": {
      "first": "2024-05-15",
-     "last": "2026-12-06",
-     "days": 936,
+     "last": "2026-12-07",
+     "days": 937,
      "missing": 139,
      "series": [
-      "gate VIRTUAL_USDT 2024-05-15 to 2026-12-06",
-      "binance-spot VIRTUALUSDT 2025-04-11 to 2026-12-06",
-      "coinbase VIRTUAL-USD 2026-04-29 to 2026-12-06"
+      "gate VIRTUAL_USDT 2024-05-15 to 2026-12-07",
+      "binance-spot VIRTUALUSDT 2025-04-11 to 2026-12-07",
+      "coinbase VIRTUAL-USD 2026-04-29 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5503,8 +5503,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5517,13 +5517,13 @@
     },
     "defillama": {
      "first": "2025-05-14",
-     "last": "2026-12-06",
-     "days": 572,
+     "last": "2026-12-07",
+     "days": 573,
      "missing": 0,
      "series": [
-      "protocol virtuals-protocol: fees 2024-10-16 to 2026-12-06",
-      "protocol virtuals-protocol: revenue 2024-10-16 to 2026-12-06",
-      "protocol virtuals-protocol: money locked 2025-05-14 to 2026-12-06"
+      "protocol virtuals-protocol: fees 2024-10-16 to 2026-12-07",
+      "protocol virtuals-protocol: revenue 2024-10-16 to 2026-12-07",
+      "protocol virtuals-protocol: money locked 2025-05-14 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5533,12 +5533,12 @@
     },
     "github": {
      "first": "2024-02-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 43,
      "missing": 0,
      "series": [
       "commits per month, 43 months, 2024-02 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5555,12 +5555,12 @@
    "sources": {
     "exchange": {
      "first": "2024-12-17",
-     "last": "2026-12-06",
-     "days": 720,
+     "last": "2026-12-07",
+     "days": 721,
      "missing": 0,
      "series": [
-      "binance-spot PENGUUSDT 2024-12-17 to 2026-12-06",
-      "coinbase PENGU-USD 2025-02-13 to 2026-12-06"
+      "binance-spot PENGUUSDT 2024-12-17 to 2026-12-07",
+      "coinbase PENGU-USD 2025-02-13 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5570,8 +5570,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5615,13 +5615,13 @@
    "sources": {
     "exchange": {
      "first": "2025-01-18",
-     "last": "2026-12-06",
-     "days": 688,
+     "last": "2026-12-07",
+     "days": 689,
      "missing": 0,
      "series": [
-      "gate TRUMP_USDT 2025-01-18 to 2026-12-06",
-      "binance-spot TRUMPUSDT 2025-01-19 to 2026-12-06",
-      "coinbase TRUMP-USD 2025-01-21 to 2026-12-06"
+      "gate TRUMP_USDT 2025-01-18 to 2026-12-07",
+      "binance-spot TRUMPUSDT 2025-01-19 to 2026-12-07",
+      "coinbase TRUMP-USD 2025-01-21 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5631,8 +5631,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5676,13 +5676,13 @@
    "sources": {
     "exchange": {
      "first": "2021-06-24",
-     "last": "2026-12-06",
-     "days": 1990,
+     "last": "2026-12-07",
+     "days": 1991,
      "missing": 2,
      "series": [
       "binance-spot KLAYBTC 2021-06-24 to 2024-10-28",
       "binance-spot KLAYUSDT 2021-06-24 to 2024-10-28",
-      "binance-spot KAIAUSDT 2024-10-31 to 2026-12-06"
+      "binance-spot KAIAUSDT 2024-10-31 to 2026-12-07"
      ],
      "left_out": 4,
      "notes": [
@@ -5697,8 +5697,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5711,14 +5711,14 @@
     },
     "defillama": {
      "first": "2021-09-02",
-     "last": "2026-12-07",
-     "days": 1923,
+     "last": "2026-12-08",
+     "days": 1924,
      "missing": 0,
      "series": [
-      "chain Kaia: fees 2024-12-12 to 2026-12-05",
-      "chain Kaia: revenue 2024-12-12 to 2026-12-05",
-      "chain Kaia: stablecoins 2022-08-21 to 2026-12-07",
-      "chain Kaia: money locked 2021-09-02 to 2026-12-07"
+      "chain Kaia: fees 2024-12-12 to 2026-12-06",
+      "chain Kaia: revenue 2024-12-12 to 2026-12-06",
+      "chain Kaia: stablecoins 2022-08-21 to 2026-12-08",
+      "chain Kaia: money locked 2021-09-02 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5728,12 +5728,12 @@
     },
     "github": {
      "first": "2019-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 90,
      "missing": 0,
      "series": [
       "commits per month, 90 months, 2019-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5750,15 +5750,15 @@
    "sources": {
     "exchange": {
      "first": "2019-06-11",
-     "last": "2026-12-06",
-     "days": 2734,
+     "last": "2026-12-07",
+     "days": 2735,
      "missing": 2,
      "series": [
       "binance-spot FTMBTC 2019-06-11 to 2025-01-13",
       "binance-spot FTMUSDT 2019-06-11 to 2025-01-13",
       "binance-spot SBTC 2025-01-16 to 2026-05-29",
-      "binance-spot SUSDT 2025-01-16 to 2026-12-06",
-      "coinbase S-USD 2025-06-24 to 2026-12-06"
+      "binance-spot SUSDT 2025-01-16 to 2026-12-07",
+      "coinbase S-USD 2025-06-24 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [
@@ -5771,8 +5771,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5785,14 +5785,14 @@
     },
     "defillama": {
      "first": "2024-10-07",
-     "last": "2026-12-07",
-     "days": 792,
+     "last": "2026-12-08",
+     "days": 793,
      "missing": 0,
      "series": [
-      "chain Sonic: fees 2025-02-06 to 2026-12-06",
-      "chain Sonic: revenue 2025-09-06 to 2026-12-06",
-      "chain Sonic: stablecoins 2025-01-29 to 2026-12-07",
-      "chain Sonic: money locked 2024-10-07 to 2026-12-07"
+      "chain Sonic: fees 2025-02-06 to 2026-12-07",
+      "chain Sonic: revenue 2025-09-06 to 2026-12-07",
+      "chain Sonic: stablecoins 2025-01-29 to 2026-12-08",
+      "chain Sonic: money locked 2024-10-07 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5802,12 +5802,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 115,
      "missing": 0,
      "series": [
       "commits per month, 115 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5824,14 +5824,14 @@
    "sources": {
     "exchange": {
      "first": "2021-02-18",
-     "last": "2026-12-06",
-     "days": 2118,
+     "last": "2026-12-07",
+     "days": 2119,
      "missing": 142,
      "series": [
-      "gate CAKE_USDT 2021-02-18 to 2026-12-06",
+      "gate CAKE_USDT 2021-02-18 to 2026-12-07",
       "binance-spot CAKEBTC 2021-02-19 to 2026-10-30",
-      "binance-spot CAKEUSDT 2021-02-19 to 2026-12-06",
-      "coinbase CAKE-USD 2025-06-12 to 2026-12-06"
+      "binance-spot CAKEUSDT 2021-02-19 to 2026-12-07",
+      "coinbase CAKE-USD 2025-06-12 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -5843,8 +5843,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5857,13 +5857,13 @@
     },
     "defillama": {
      "first": "2021-04-22",
-     "last": "2026-12-07",
-     "days": 2056,
+     "last": "2026-12-08",
+     "days": 2057,
      "missing": 0,
      "series": [
-      "protocol pancakeswap: fees 2021-04-24 to 2026-12-06",
-      "protocol pancakeswap: revenue 2021-04-24 to 2026-12-06",
-      "protocol pancakeswap: money locked 2021-04-22 to 2026-12-07"
+      "protocol pancakeswap: fees 2021-04-24 to 2026-12-07",
+      "protocol pancakeswap: revenue 2021-04-24 to 2026-12-07",
+      "protocol pancakeswap: money locked 2021-04-22 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5873,12 +5873,12 @@
     },
     "github": {
      "first": "2020-10-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 106,
      "missing": 0,
      "series": [
       "commits per month, 106 months, 2020-10 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5895,13 +5895,13 @@
    "sources": {
     "exchange": {
      "first": "2017-09-30",
-     "last": "2026-12-06",
-     "days": 3355,
+     "last": "2026-12-07",
+     "days": 3356,
      "missing": 108,
      "series": [
       "binance-spot IOTABTC 2017-09-30 to 2026-05-22",
-      "gate IOTA_USDT 2017-12-18 to 2026-12-06",
-      "binance-spot IOTAUSDT 2018-05-31 to 2026-12-06"
+      "gate IOTA_USDT 2017-12-18 to 2026-12-07",
+      "binance-spot IOTAUSDT 2018-05-31 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -5913,8 +5913,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5927,13 +5927,13 @@
     },
     "defillama": {
      "first": "2024-06-06",
-     "last": "2026-12-07",
-     "days": 915,
+     "last": "2026-12-08",
+     "days": 916,
      "missing": 0,
      "series": [
-      "chain IOTA EVM: fees 2024-03-19 to 2026-12-05",
-      "chain IOTA EVM: stablecoins 2026-04-28 to 2026-12-07",
-      "chain IOTA EVM: money locked 2024-06-06 to 2026-12-07"
+      "chain IOTA EVM: fees 2024-03-19 to 2026-12-06",
+      "chain IOTA EVM: stablecoins 2026-04-28 to 2026-12-08",
+      "chain IOTA EVM: money locked 2024-06-06 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5943,12 +5943,12 @@
     },
     "github": {
      "first": "2019-03-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 163,
      "missing": 0,
      "series": [
       "commits per month, 163 months, 2019-03 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -5965,13 +5965,13 @@
    "sources": {
     "exchange": {
      "first": "2019-10-25",
-     "last": "2026-12-06",
-     "days": 2600,
+     "last": "2026-12-07",
+     "days": 2601,
      "missing": 0,
      "series": [
-      "binance-spot STXBTC 2019-10-25 to 2026-12-06",
-      "binance-spot STXUSDT 2019-10-25 to 2026-12-06",
-      "coinbase STX-USD 2022-01-20 to 2026-12-06"
+      "binance-spot STXBTC 2019-10-25 to 2026-12-07",
+      "binance-spot STXUSDT 2019-10-25 to 2026-12-07",
+      "coinbase STX-USD 2022-01-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -5981,8 +5981,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -5995,14 +5995,14 @@
     },
     "defillama": {
      "first": "2021-12-13",
-     "last": "2026-12-07",
-     "days": 1821,
+     "last": "2026-12-08",
+     "days": 1822,
      "missing": 0,
      "series": [
-      "chain Stacks: fees 2025-05-11 to 2026-12-06",
-      "chain Stacks: revenue 2025-05-11 to 2026-12-06",
-      "chain Stacks: stablecoins 2024-08-20 to 2026-12-07",
-      "chain Stacks: money locked 2021-12-13 to 2026-12-07"
+      "chain Stacks: fees 2025-05-11 to 2026-12-07",
+      "chain Stacks: revenue 2025-05-11 to 2026-12-07",
+      "chain Stacks: stablecoins 2024-08-20 to 2026-12-08",
+      "chain Stacks: money locked 2021-12-13 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6012,12 +6012,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6034,14 +6034,14 @@
    "sources": {
     "exchange": {
      "first": "2021-11-09",
-     "last": "2026-12-06",
-     "days": 1854,
+     "last": "2026-12-07",
+     "days": 1855,
      "missing": 0,
      "series": [
-      "gate ENS_USDT 2021-11-09 to 2026-12-06",
+      "gate ENS_USDT 2021-11-09 to 2026-12-07",
       "binance-spot ENSBTC 2021-11-10 to 2026-01-20",
-      "binance-spot ENSUSDT 2021-11-10 to 2026-12-06",
-      "coinbase ENS-USD 2021-11-16 to 2026-12-06"
+      "binance-spot ENSUSDT 2021-11-10 to 2026-12-07",
+      "coinbase ENS-USD 2021-11-16 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6051,8 +6051,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6065,12 +6065,12 @@
     },
     "defillama": {
      "first": "2019-12-31",
-     "last": "2026-12-06",
-     "days": 2533,
+     "last": "2026-12-07",
+     "days": 2534,
      "missing": 0,
      "series": [
-      "protocol ens: fees 2019-12-31 to 2026-12-06",
-      "protocol ens: revenue 2019-12-31 to 2026-12-06"
+      "protocol ens: fees 2019-12-31 to 2026-12-07",
+      "protocol ens: revenue 2019-12-31 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6080,12 +6080,12 @@
     },
     "github": {
      "first": "2021-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 68,
      "missing": 0,
      "series": [
       "commits per month, 68 months, 2021-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6102,13 +6102,13 @@
    "sources": {
     "exchange": {
      "first": "2024-11-21",
-     "last": "2026-12-06",
-     "days": 746,
+     "last": "2026-12-07",
+     "days": 747,
      "missing": 1,
      "series": [
-      "gate MORPHO_USDT 2024-11-21 to 2026-12-06",
-      "coinbase MORPHO-USD 2025-02-27 to 2026-12-06",
-      "binance-spot MORPHOUSDT 2025-10-03 to 2026-12-06"
+      "gate MORPHO_USDT 2024-11-21 to 2026-12-07",
+      "coinbase MORPHO-USD 2025-02-27 to 2026-12-07",
+      "binance-spot MORPHOUSDT 2025-10-03 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6118,8 +6118,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6132,13 +6132,13 @@
     },
     "defillama": {
      "first": "2022-08-19",
-     "last": "2026-12-07",
-     "days": 1572,
+     "last": "2026-12-08",
+     "days": 1573,
      "missing": 0,
      "series": [
-      "protocol morpho: fees 2024-02-15 to 2026-12-06",
-      "protocol morpho: revenue 2024-02-15 to 2026-12-06",
-      "protocol morpho: money locked 2022-08-19 to 2026-12-07"
+      "protocol morpho: fees 2024-02-15 to 2026-12-07",
+      "protocol morpho: revenue 2024-02-15 to 2026-12-07",
+      "protocol morpho: money locked 2022-08-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6148,12 +6148,12 @@
     },
     "github": {
      "first": "2023-06-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 42,
      "missing": 0,
      "series": [
       "commits per month, 42 months, 2023-06 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6170,14 +6170,14 @@
    "sources": {
     "exchange": {
      "first": "2025-07-10",
-     "last": "2026-12-06",
-     "days": 515,
+     "last": "2026-12-07",
+     "days": 516,
      "missing": 1002,
      "series": [
-      "coinbase SKY-USD 2025-07-10 to 2026-12-06",
+      "coinbase SKY-USD 2025-07-10 to 2026-12-07",
       "binance-spot SKYBTC 2025-09-17 to 2026-06-05",
-      "binance-spot SKYUSDT 2025-09-17 to 2026-12-06",
-      "gate SKY_USDT 2025-09-17 to 2026-12-06"
+      "binance-spot SKYUSDT 2025-09-17 to 2026-12-07",
+      "gate SKY_USDT 2025-09-17 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6187,8 +6187,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6201,13 +6201,13 @@
     },
     "defillama": {
      "first": "2019-01-04",
-     "last": "2026-12-07",
-     "days": 2895,
+     "last": "2026-12-08",
+     "days": 2896,
      "missing": 0,
      "series": [
-      "protocol sky: fees 2019-11-18 to 2026-12-06",
-      "protocol sky: revenue 2019-11-18 to 2026-12-06",
-      "protocol sky: money locked 2019-01-04 to 2026-12-07"
+      "protocol sky: fees 2019-11-18 to 2026-12-07",
+      "protocol sky: revenue 2019-11-18 to 2026-12-07",
+      "protocol sky: money locked 2019-01-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6236,13 +6236,13 @@
    "sources": {
     "exchange": {
      "first": "2025-07-14",
-     "last": "2026-12-06",
-     "days": 511,
+     "last": "2026-12-07",
+     "days": 512,
      "missing": 0,
      "series": [
-      "gate PUMP_USDT 2025-07-14 to 2026-12-06",
-      "coinbase PUMP-USD 2025-07-15 to 2026-12-06",
-      "binance-spot PUMPUSDT 2025-09-11 to 2026-12-06"
+      "gate PUMP_USDT 2025-07-14 to 2026-12-07",
+      "coinbase PUMP-USD 2025-07-15 to 2026-12-07",
+      "binance-spot PUMPUSDT 2025-09-11 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6252,8 +6252,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6266,13 +6266,13 @@
     },
     "defillama": {
      "first": "2025-03-21",
-     "last": "2026-12-06",
-     "days": 626,
+     "last": "2026-12-07",
+     "days": 627,
      "missing": 0,
      "series": [
-      "protocol pump: fees 2024-03-01 to 2026-12-05",
-      "protocol pump: revenue 2024-03-01 to 2026-12-05",
-      "protocol pump: money locked 2025-03-21 to 2026-12-06"
+      "protocol pump: fees 2024-03-01 to 2026-12-06",
+      "protocol pump: revenue 2024-03-01 to 2026-12-06",
+      "protocol pump: money locked 2025-03-21 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6304,13 +6304,13 @@
    "sources": {
     "exchange": {
      "first": "2025-09-19",
-     "last": "2026-12-06",
-     "days": 444,
+     "last": "2026-12-07",
+     "days": 445,
      "missing": 2,
      "series": [
-      "gate ASTER_USDT 2025-09-19 to 2026-12-06",
-      "binance-spot ASTERUSDT 2025-10-06 to 2026-12-06",
-      "coinbase ASTER-USD 2025-11-20 to 2026-12-06"
+      "gate ASTER_USDT 2025-09-19 to 2026-12-07",
+      "binance-spot ASTERUSDT 2025-10-06 to 2026-12-07",
+      "coinbase ASTER-USD 2025-11-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6320,8 +6320,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6334,12 +6334,12 @@
     },
     "defillama": {
      "first": "2022-05-19",
-     "last": "2026-12-07",
-     "days": 1664,
+     "last": "2026-12-08",
+     "days": 1665,
      "missing": 0,
      "series": [
-      "protocol aster: fees 2023-07-18 to 2026-12-06",
-      "protocol aster: money locked 2022-05-19 to 2026-12-07"
+      "protocol aster: fees 2023-07-18 to 2026-12-07",
+      "protocol aster: money locked 2022-05-19 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6371,12 +6371,12 @@
    "sources": {
     "exchange": {
      "first": "2025-09-25",
-     "last": "2026-12-06",
-     "days": 438,
+     "last": "2026-12-07",
+     "days": 439,
      "missing": 0,
      "series": [
-      "binance-spot XPLUSDT 2025-09-25 to 2026-12-06",
-      "coinbase XPL-USD 2025-12-02 to 2026-12-06"
+      "binance-spot XPLUSDT 2025-09-25 to 2026-12-07",
+      "coinbase XPL-USD 2025-12-02 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6386,8 +6386,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6400,14 +6400,14 @@
     },
     "defillama": {
      "first": "2025-09-04",
-     "last": "2026-12-07",
-     "days": 460,
+     "last": "2026-12-08",
+     "days": 461,
      "missing": 0,
      "series": [
-      "chain Plasma: fees 2025-09-24 to 2026-12-05",
-      "chain Plasma: revenue 2025-09-24 to 2026-12-05",
-      "chain Plasma: stablecoins 2025-09-24 to 2026-12-07",
-      "chain Plasma: money locked 2025-09-04 to 2026-12-07"
+      "chain Plasma: fees 2025-09-24 to 2026-12-06",
+      "chain Plasma: revenue 2025-09-24 to 2026-12-06",
+      "chain Plasma: stablecoins 2025-09-24 to 2026-12-08",
+      "chain Plasma: money locked 2025-09-04 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6436,14 +6436,14 @@
    "sources": {
     "exchange": {
      "first": "2021-11-05",
-     "last": "2026-12-06",
-     "days": 1858,
+     "last": "2026-12-07",
+     "days": 1859,
      "missing": 0,
      "series": [
-      "gate IMX_USDT 2021-11-05 to 2026-12-06",
-      "coinbase IMX-USD 2021-12-09 to 2026-12-06",
+      "gate IMX_USDT 2021-11-05 to 2026-12-07",
+      "coinbase IMX-USD 2021-12-09 to 2026-12-07",
       "binance-spot IMXBTC 2022-01-10 to 2026-02-03",
-      "binance-spot IMXUSDT 2022-01-10 to 2026-12-06"
+      "binance-spot IMXUSDT 2022-01-10 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6453,8 +6453,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6467,13 +6467,13 @@
     },
     "defillama": {
      "first": "2024-03-22",
-     "last": "2026-12-07",
-     "days": 991,
+     "last": "2026-12-08",
+     "days": 992,
      "missing": 0,
      "series": [
-      "chain Immutable zkEVM: stablecoins 2024-05-21 to 2026-12-07",
-      "chain Immutable zkEVM: money locked 2024-03-22 to 2026-12-07",
-      "protocol immutablex: money locked 2021-09-20 to 2026-12-06"
+      "chain Immutable zkEVM: stablecoins 2024-05-21 to 2026-12-08",
+      "chain Immutable zkEVM: money locked 2024-03-22 to 2026-12-08",
+      "protocol immutablex: money locked 2021-09-20 to 2026-12-07"
      ],
      "left_out": 0,
      "notes": [],
@@ -6483,12 +6483,12 @@
     },
     "github": {
      "first": "2022-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 101,
      "missing": 0,
      "series": [
       "commits per month, 101 months, 2022-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6505,13 +6505,13 @@
    "sources": {
     "exchange": {
      "first": "2021-02-23",
-     "last": "2026-12-06",
-     "days": 2113,
+     "last": "2026-12-07",
+     "days": 2114,
      "missing": 2,
      "series": [
-      "gate RAY_USDT 2021-02-23 to 2026-12-06",
-      "binance-spot RAYUSDT 2021-08-10 to 2026-12-06",
-      "coinbase RAY-USD 2026-01-14 to 2026-12-06"
+      "gate RAY_USDT 2021-02-23 to 2026-12-07",
+      "binance-spot RAYUSDT 2021-08-10 to 2026-12-07",
+      "coinbase RAY-USD 2026-01-14 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -6523,8 +6523,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6537,13 +6537,13 @@
     },
     "defillama": {
      "first": "2021-03-17",
-     "last": "2026-12-07",
-     "days": 2092,
+     "last": "2026-12-08",
+     "days": 2093,
      "missing": 0,
      "series": [
-      "protocol raydium: fees 2022-10-17 to 2026-12-06",
-      "protocol raydium: revenue 2022-10-17 to 2026-12-06",
-      "protocol raydium: money locked 2021-03-17 to 2026-12-07"
+      "protocol raydium: fees 2022-10-17 to 2026-12-07",
+      "protocol raydium: revenue 2022-10-17 to 2026-12-07",
+      "protocol raydium: money locked 2021-03-17 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6553,12 +6553,12 @@
     },
     "github": {
      "first": "2022-05-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 55,
      "missing": 0,
      "series": [
       "commits per month, 55 months, 2022-05 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6575,14 +6575,14 @@
    "sources": {
     "exchange": {
      "first": "2021-02-16",
-     "last": "2026-12-06",
-     "days": 2119,
+     "last": "2026-12-07",
+     "days": 2120,
      "missing": 13,
      "series": [
-      "gate JASMY_USDT 2021-02-16 to 2026-12-06",
-      "coinbase JASMY-USD 2021-10-07 to 2026-12-06",
+      "gate JASMY_USDT 2021-02-16 to 2026-12-07",
+      "coinbase JASMY-USD 2021-10-07 to 2026-12-07",
       "binance-spot JASMYBTC 2021-11-22 to 2023-05-26",
-      "binance-spot JASMYUSDT 2021-11-22 to 2026-12-06"
+      "binance-spot JASMYUSDT 2021-11-22 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -6594,8 +6594,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6620,12 +6620,12 @@
     },
     "github": {
      "first": "2020-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 159,
      "missing": 0,
      "series": [
       "commits per month, 159 months, 2020-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6642,11 +6642,11 @@
    "sources": {
     "exchange": {
      "first": "2019-04-21",
-     "last": "2026-12-06",
-     "days": 2786,
+     "last": "2026-12-07",
+     "days": 2787,
      "missing": 1,
      "series": [
-      "gate GT_USDT 2019-04-21 to 2026-12-06"
+      "gate GT_USDT 2019-04-21 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -6658,8 +6658,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6672,13 +6672,13 @@
     },
     "defillama": {
      "first": "2025-10-07",
-     "last": "2026-12-07",
-     "days": 427,
+     "last": "2026-12-08",
+     "days": 428,
      "missing": 0,
      "series": [
-      "chain GateLayer: fees 2025-09-17 to 2026-12-05",
-      "chain GateLayer: stablecoins 2026-04-28 to 2026-12-07",
-      "chain GateLayer: money locked 2025-10-07 to 2026-12-07"
+      "chain GateLayer: fees 2025-09-17 to 2026-12-06",
+      "chain GateLayer: stablecoins 2026-04-28 to 2026-12-08",
+      "chain GateLayer: money locked 2025-10-07 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6710,13 +6710,13 @@
    "sources": {
     "exchange": {
      "first": "2022-04-29",
-     "last": "2026-12-06",
-     "days": 1683,
+     "last": "2026-12-07",
+     "days": 1684,
      "missing": 1457,
      "series": [
-      "binance-spot NEXOBTC 2022-04-29 to 2026-12-06",
-      "binance-spot NEXOUSDT 2022-04-29 to 2026-12-06",
-      "gate NEXO_USDT 2022-04-30 to 2026-12-06"
+      "binance-spot NEXOBTC 2022-04-29 to 2026-12-07",
+      "binance-spot NEXOUSDT 2022-04-29 to 2026-12-07",
+      "gate NEXO_USDT 2022-04-30 to 2026-12-07"
      ],
      "left_out": 20,
      "notes": [
@@ -6728,8 +6728,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6754,12 +6754,12 @@
     },
     "github": {
      "first": "2018-04-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 104,
      "missing": 0,
      "series": [
       "commits per month, 104 months, 2018-04 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6776,14 +6776,14 @@
    "sources": {
     "exchange": {
      "first": "2017-12-23",
-     "last": "2026-12-06",
-     "days": 3271,
+     "last": "2026-12-07",
+     "days": 3272,
      "missing": 0,
      "series": [
-      "gate XTZ_USDT 2017-12-23 to 2026-12-06",
-      "coinbase XTZ-USD 2019-08-06 to 2026-12-06",
+      "gate XTZ_USDT 2017-12-23 to 2026-12-07",
+      "coinbase XTZ-USD 2019-08-06 to 2026-12-07",
       "binance-spot XTZBTC 2019-09-24 to 2026-10-30",
-      "binance-spot XTZUSDT 2019-09-24 to 2026-12-06"
+      "binance-spot XTZUSDT 2019-09-24 to 2026-12-07"
      ],
      "left_out": 1,
      "notes": [
@@ -6795,8 +6795,8 @@
     },
     "coingecko": {
      "first": "2025-11-30",
-     "last": "2026-12-06",
-     "days": 372,
+     "last": "2026-12-07",
+     "days": 373,
      "missing": 0,
      "series": [
       "daily price, market cap, volume"
@@ -6809,14 +6809,14 @@
     },
     "defillama": {
      "first": "2020-09-30",
-     "last": "2026-12-07",
-     "days": 2260,
+     "last": "2026-12-08",
+     "days": 2261,
      "missing": 0,
      "series": [
-      "chain Tezos: fees 2022-04-15 to 2026-12-05",
-      "chain Tezos: revenue 2022-04-15 to 2026-12-05",
-      "chain Tezos: stablecoins 2022-08-15 to 2026-12-07",
-      "chain Tezos: money locked 2020-09-30 to 2026-12-07"
+      "chain Tezos: fees 2022-04-15 to 2026-12-06",
+      "chain Tezos: revenue 2022-04-15 to 2026-12-06",
+      "chain Tezos: stablecoins 2022-08-15 to 2026-12-08",
+      "chain Tezos: money locked 2020-09-30 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6826,12 +6826,12 @@
     },
     "github": {
      "first": "2017-01-01",
-     "last": "2026-12-07",
+     "last": "2026-12-08",
      "days": 119,
      "missing": 0,
      "series": [
       "commits per month, 119 months, 2017-01 to 2026-11",
-      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-07"
+      "stars, forks, issues, commits in 30 days, daily 2026-11-29 to 2026-12-08"
      ],
      "left_out": 0,
      "notes": [],
@@ -6877,16 +6877,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-11-27",
+   "last": "2026-12-04",
    "first_known": "2019-02-04",
    "first_published": "2019-02-04",
-   "held": 2500,
+   "held": 2505,
    "empty": 85,
    "missing": 0,
-   "publications": 11978,
+   "publications": 11983,
    "revised": 2289,
-   "last_published": "2026-11-30",
-   "last_value_published": "2026-11-30",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 6,
    "flagged": [],
    "weekend_days": null
@@ -6901,16 +6901,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "first_known": "2017-01-04",
    "first_published": "2017-01-04",
-   "held": 2480,
+   "held": 2481,
    "empty": 109,
    "missing": 0,
-   "publications": 2592,
+   "publications": 2593,
    "revised": 3,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 1,
    "flagged": [],
    "weekend_days": null
@@ -6925,16 +6925,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "first_known": "2017-01-04",
    "first_published": "2017-01-04",
-   "held": 2480,
+   "held": 2481,
    "empty": 109,
    "missing": 0,
-   "publications": 2590,
+   "publications": 2591,
    "revised": 1,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 1,
    "flagged": [],
    "weekend_days": null
@@ -6973,16 +6973,16 @@
    "publisher": "Federal Reserve Bank of New York",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-03",
    "first_published": "2017-01-03",
-   "held": 2474,
+   "held": 2475,
    "empty": 116,
    "missing": 0,
-   "publications": 3079,
+   "publications": 3080,
    "revised": 245,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": null
@@ -7069,16 +7069,16 @@
    "publisher": "Federal Reserve, from Treasury prices",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-04",
    "first_published": "2017-01-04",
-   "held": 2481,
+   "held": 2482,
    "empty": 109,
    "missing": 0,
-   "publications": 2592,
+   "publications": 2593,
    "revised": 2,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": null
@@ -7189,16 +7189,16 @@
    "publisher": "US Treasury, via the Federal Reserve",
    "note": "",
    "first": "2017-01-02",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-04",
    "first_published": "2017-01-04",
-   "held": 2482,
+   "held": 2483,
    "empty": 108,
    "missing": 0,
-   "publications": 2594,
+   "publications": 2595,
    "revised": 3,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": null
@@ -7213,16 +7213,16 @@
    "publisher": "Federal Reserve",
    "note": "",
    "first": "2017-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "first_known": "2017-01-03",
    "first_published": "2017-01-03",
-   "held": 3624,
+   "held": 3625,
    "empty": 0,
    "missing": 0,
-   "publications": 3625,
+   "publications": 3626,
    "revised": 1,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 1,
    "flagged": [],
    "weekend_days": null
@@ -7333,16 +7333,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-03",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-03",
    "first_published": "2017-01-03",
-   "held": 2495,
+   "held": 2496,
    "empty": 0,
    "missing": 0,
-   "publications": 2495,
+   "publications": 2496,
    "revised": 0,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": 0
@@ -7357,16 +7357,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-03",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-03",
    "first_published": "2017-01-03",
-   "held": 2495,
+   "held": 2496,
    "empty": 0,
    "missing": 0,
-   "publications": 2495,
+   "publications": 2496,
    "revised": 0,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": 0
@@ -7381,16 +7381,16 @@
    "publisher": "",
    "note": "",
    "first": "2017-01-03",
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "first_known": "2017-01-03",
    "first_published": "2017-01-03",
-   "held": 2498,
+   "held": 2499,
    "empty": 0,
    "missing": 0,
-   "publications": 2498,
+   "publications": 2499,
    "revised": 0,
-   "last_published": "2026-12-04",
-   "last_value_published": "2026-12-04",
+   "last_published": "2026-12-07",
+   "last_value_published": "2026-12-07",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": 0
@@ -7435,16 +7435,16 @@
    "publisher": "",
    "note": "",
    "first": "2018-02-01",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "first_known": "2018-02-01",
    "first_published": "2018-02-01",
-   "held": 3228,
+   "held": 3229,
    "empty": 0,
    "missing": 4,
-   "publications": 3228,
+   "publications": 3229,
    "revised": 0,
-   "last_published": "2026-12-07",
-   "last_value_published": "2026-12-07",
+   "last_published": "2026-12-08",
+   "last_value_published": "2026-12-08",
    "typical_delay_days": 0,
    "flagged": [],
    "weekend_days": null
@@ -7458,8 +7458,8 @@
    "in_table": true,
    "peak_day": "2026-05-20",
    "first": "2017-11-29",
-   "last": "2026-12-07",
-   "days": 3296,
+   "last": "2026-12-08",
+   "days": 3297,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7470,8 +7470,8 @@
    "in_table": true,
    "peak_day": "2026-03-18",
    "first": "2018-09-11",
-   "last": "2026-12-07",
-   "days": 3010,
+   "last": "2026-12-08",
+   "days": 3011,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7482,8 +7482,8 @@
    "in_table": true,
    "peak_day": "2022-11-15",
    "first": "2020-04-17",
-   "last": "2026-12-07",
-   "days": 2420,
+   "last": "2026-12-08",
+   "days": 2421,
    "missing": 6,
    "first_collected": "2026-12-06"
   },
@@ -7494,8 +7494,8 @@
    "in_table": true,
    "peak_day": "2022-05-07",
    "first": "2020-11-26",
-   "last": "2026-12-07",
-   "days": 535,
+   "last": "2026-12-08",
+   "days": 536,
    "missing": 1668,
    "first_collected": "2026-12-06"
   },
@@ -7506,8 +7506,8 @@
    "in_table": true,
    "peak_day": "2025-10-04",
    "first": "2023-12-11",
-   "last": "2026-12-07",
-   "days": 1093,
+   "last": "2026-12-08",
+   "days": 1094,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7518,8 +7518,8 @@
    "in_table": true,
    "peak_day": "2022-02-16",
    "first": "2019-11-19",
-   "last": "2026-12-07",
-   "days": 2576,
+   "last": "2026-12-08",
+   "days": 2577,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7530,8 +7530,8 @@
    "in_table": true,
    "peak_day": "2026-04-01",
    "first": "2024-09-18",
-   "last": "2026-12-07",
-   "days": 811,
+   "last": "2026-12-08",
+   "days": 812,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7542,8 +7542,8 @@
    "in_table": true,
    "peak_day": "2026-02-11",
    "first": "2025-04-28",
-   "last": "2026-12-07",
-   "days": 589,
+   "last": "2026-12-08",
+   "days": 590,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7554,8 +7554,8 @@
    "in_table": true,
    "peak_day": "2026-03-05",
    "first": "2023-08-08",
-   "last": "2026-12-07",
-   "days": 1218,
+   "last": "2026-12-08",
+   "days": 1219,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7566,8 +7566,8 @@
    "in_table": true,
    "peak_day": "2024-04-28",
    "first": "2023-05-27",
-   "last": "2026-12-07",
-   "days": 1291,
+   "last": "2026-12-08",
+   "days": 1292,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7578,8 +7578,8 @@
    "in_table": true,
    "peak_day": "2023-10-20",
    "first": "2019-01-05",
-   "last": "2026-12-07",
-   "days": 2894,
+   "last": "2026-12-08",
+   "days": 2895,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7590,8 +7590,8 @@
    "in_table": true,
    "peak_day": "2022-01-05",
    "first": "2021-05-31",
-   "last": "2026-12-07",
-   "days": 1988,
+   "last": "2026-12-08",
+   "days": 1989,
    "missing": 29,
    "first_collected": "2026-12-06"
   },
@@ -7602,8 +7602,8 @@
    "in_table": true,
    "peak_day": "2026-05-12",
    "first": "2025-07-12",
-   "last": "2026-12-07",
-   "days": 514,
+   "last": "2026-12-08",
+   "days": 515,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7614,8 +7614,8 @@
    "in_table": true,
    "peak_day": "2022-03-15",
    "first": "2020-12-21",
-   "last": "2026-12-07",
-   "days": 2174,
+   "last": "2026-12-08",
+   "days": 2175,
    "missing": 4,
    "first_collected": "2026-12-06"
   },
@@ -7626,8 +7626,8 @@
    "in_table": true,
    "peak_day": "2026-11-21",
    "first": "2024-08-23",
-   "last": "2026-12-07",
-   "days": 817,
+   "last": "2026-12-08",
+   "days": 818,
    "missing": 20,
    "first_collected": "2026-12-06"
   },
@@ -7638,8 +7638,8 @@
    "in_table": true,
    "peak_day": "2021-04-05",
    "first": "2021-04-03",
-   "last": "2026-12-07",
-   "days": 2075,
+   "last": "2026-12-08",
+   "days": 2076,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7650,8 +7650,8 @@
    "in_table": true,
    "peak_day": "2025-10-15",
    "first": "2025-03-24",
-   "last": "2026-12-07",
-   "days": 624,
+   "last": "2026-12-08",
+   "days": 625,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7662,8 +7662,8 @@
    "in_table": true,
    "peak_day": "2025-01-07",
    "first": "2024-05-24",
-   "last": "2026-12-07",
-   "days": 928,
+   "last": "2026-12-08",
+   "days": 929,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7674,8 +7674,8 @@
    "in_table": true,
    "peak_day": "2025-11-05",
    "first": "2024-12-14",
-   "last": "2026-12-07",
-   "days": 724,
+   "last": "2026-12-08",
+   "days": 725,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7686,8 +7686,8 @@
    "in_table": true,
    "peak_day": "2026-10-12",
    "first": "2022-05-02",
-   "last": "2026-12-07",
-   "days": 1599,
+   "last": "2026-12-08",
+   "days": 1600,
    "missing": 82,
    "first_collected": "2026-12-06"
   },
@@ -7698,8 +7698,8 @@
    "in_table": true,
    "peak_day": "2026-11-22",
    "first": "2026-01-09",
-   "last": "2026-12-07",
-   "days": 333,
+   "last": "2026-12-08",
+   "days": 334,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7710,8 +7710,8 @@
    "in_table": true,
    "peak_day": "2021-05-14",
    "first": "2021-04-05",
-   "last": "2026-12-07",
-   "days": 2073,
+   "last": "2026-12-08",
+   "days": 2074,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7722,8 +7722,8 @@
    "in_table": true,
    "peak_day": "2026-12-05",
    "first": "2026-09-30",
-   "last": "2026-12-07",
-   "days": 69,
+   "last": "2026-12-08",
+   "days": 70,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7734,8 +7734,8 @@
    "in_table": true,
    "peak_day": "2021-05-24",
    "first": "2018-09-11",
-   "last": "2026-12-07",
-   "days": 3010,
+   "last": "2026-12-08",
+   "days": 3011,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7746,8 +7746,8 @@
    "in_table": true,
    "peak_day": "2026-09-25",
    "first": "2026-02-17",
-   "last": "2026-12-07",
-   "days": 294,
+   "last": "2026-12-08",
+   "days": 295,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7758,8 +7758,8 @@
    "in_table": true,
    "peak_day": "2025-12-21",
    "first": "2025-10-18",
-   "last": "2026-12-07",
-   "days": 416,
+   "last": "2026-12-08",
+   "days": 417,
    "missing": 0,
    "first_collected": "2026-12-06"
   },
@@ -7770,8 +7770,8 @@
    "in_table": true,
    "peak_day": "2022-04-11",
    "first": "2020-12-15",
-   "last": "2026-12-07",
-   "days": 2013,
+   "last": "2026-12-08",
+   "days": 2014,
    "missing": 171,
    "first_collected": "2026-12-06"
   }
