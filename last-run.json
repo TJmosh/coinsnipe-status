@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-10T00:55:41Z",
+  "updated_at": "2026-12-11T00:56:22Z",
   "last_run": {
-    "date": "2026-12-10",
-    "started_at": "2026-12-10T00:30:10Z",
-    "finished_at": "2026-12-10T00:55:39Z",
+    "date": "2026-12-11",
+    "started_at": "2026-12-11T00:30:10Z",
+    "finished_at": "2026-12-11T00:56:20Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -33,13 +33,24 @@
       "unit": "coins"
     },
     {
+      "source": "bitview",
+      "label": "Bitview: Bitcoin's cycle data (CC BY 4.0)",
+      "status": "ok",
+      "coins_saved": 8,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 46978,
+      "hacks_list": null,
+      "unit": "series"
+    },
+    {
       "source": "coingecko",
       "label": "CoinGecko Demo",
       "status": "ok",
       "coins_saved": 100,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2255,
+      "rows_saved": 2274,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -83,7 +94,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 538,
+      "rows_saved": 10,
       "hacks_list": null,
       "unit": "series"
     },
@@ -105,7 +116,18 @@
       "coins_saved": 112,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 4654,
+      "rows_saved": 4651,
+      "hacks_list": null,
+      "unit": "coins"
+    },
+    {
+      "source": "publish",
+      "label": "The daily file, uploaded to the delivery network (Supabase Storage)",
+      "status": "ok",
+      "coins_saved": 0,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 0,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -122,6 +144,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-11",
+      "status": "ok"
+    },
     {
       "date": "2026-12-10",
       "status": "ok"
@@ -172,10 +198,6 @@
     },
     {
       "date": "2026-11-28",
-      "status": "ok"
-    },
-    {
-      "date": "2026-11-27",
       "status": "ok"
     }
   ]
