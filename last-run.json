@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-14T00:56:32Z",
+  "updated_at": "2026-12-15T01:00:31Z",
   "last_run": {
-    "date": "2026-12-14",
-    "started_at": "2026-12-14T00:30:10Z",
-    "finished_at": "2026-12-14T00:56:30Z",
+    "date": "2026-12-15",
+    "started_at": "2026-12-15T00:30:10Z",
+    "finished_at": "2026-12-15T01:00:29Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -50,7 +50,7 @@
       "coins_saved": 100,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2263,
+      "rows_saved": 2271,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -61,7 +61,7 @@
       "coins_saved": 82,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 330,
+      "rows_saved": 332,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -94,7 +94,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 0,
+      "rows_saved": 11,
       "hacks_list": null,
       "unit": "series"
     },
@@ -116,7 +116,7 @@
       "coins_saved": 112,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 4655,
+      "rows_saved": 4657,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -127,7 +127,7 @@
       "coins_saved": 23,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 13,
+      "rows_saved": 65,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -143,18 +143,33 @@
       "unit": "coins"
     },
     {
+      "source": "x",
+      "label": "Posts from X: 20 vetted accounts (X's paid API)",
+      "status": "failed",
+      "coins_saved": 0,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 0,
+      "hacks_list": null,
+      "unit": "sources"
+    },
+    {
       "source": "yahoo",
       "label": "Yahoo Finance (S&P 500, Nasdaq, VIX, gold)",
       "status": "ok",
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 0,
+      "rows_saved": 3,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-15",
+      "status": "ok"
+    },
     {
       "date": "2026-12-14",
       "status": "ok"
@@ -205,10 +220,6 @@
     },
     {
       "date": "2026-12-02",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-01",
       "status": "ok"
     }
   ]
