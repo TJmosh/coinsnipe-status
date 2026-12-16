@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-15T01:00:31Z",
+  "updated_at": "2026-12-16T01:01:38Z",
   "last_run": {
-    "date": "2026-12-15",
-    "started_at": "2026-12-15T00:30:10Z",
-    "finished_at": "2026-12-15T01:00:29Z",
+    "date": "2026-12-16",
+    "started_at": "2026-12-16T00:30:10Z",
+    "finished_at": "2026-12-16T01:01:36Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -25,10 +25,10 @@
       "source": "binance_derivatives",
       "label": "Binance funding and open interest",
       "status": "ok",
-      "coins_saved": 85,
+      "coins_saved": 87,
       "coins_not_listed": 15,
       "coins_failed": 0,
-      "rows_saved": 609,
+      "rows_saved": 10633,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -47,10 +47,10 @@
       "source": "coingecko",
       "label": "CoinGecko Demo",
       "status": "ok",
-      "coins_saved": 100,
+      "coins_saved": 102,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2271,
+      "rows_saved": 2720,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -58,10 +58,10 @@
       "source": "defillama",
       "label": "DefiLlama",
       "status": "ok",
-      "coins_saved": 82,
+      "coins_saved": 84,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 332,
+      "rows_saved": 11303,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -80,10 +80,10 @@
       "source": "exchange_prices",
       "label": "Exchange daily prices (Binance, Coinbase, OKX, Gate)",
       "status": "ok",
-      "coins_saved": 99,
+      "coins_saved": 101,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 251,
+      "rows_saved": 3966,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -94,7 +94,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 11,
+      "rows_saved": 8,
       "hacks_list": null,
       "unit": "series"
     },
@@ -102,10 +102,10 @@
       "source": "github",
       "label": "GitHub developer activity",
       "status": "ok",
-      "coins_saved": 79,
+      "coins_saved": 81,
       "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 390,
+      "rows_saved": 460,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -113,10 +113,10 @@
       "source": "inputs",
       "label": "The model's inputs (worked out from the data above)",
       "status": "ok",
-      "coins_saved": 112,
+      "coins_saved": 114,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 4657,
+      "rows_saved": 5364,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -145,11 +145,11 @@
     {
       "source": "x",
       "label": "Posts from X: 20 vetted accounts (X's paid API)",
-      "status": "failed",
-      "coins_saved": 0,
+      "status": "ok",
+      "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 0,
+      "rows_saved": 92,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -160,12 +160,16 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 3,
+      "rows_saved": 4,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-16",
+      "status": "ok"
+    },
     {
       "date": "2026-12-15",
       "status": "ok"
@@ -216,10 +220,6 @@
     },
     {
       "date": "2026-12-03",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-02",
       "status": "ok"
     }
   ]
