@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-17T00:59:08Z",
+  "updated_at": "2026-12-18T00:59:00Z",
   "last_run": {
-    "date": "2026-12-17",
-    "started_at": "2026-12-17T00:30:10Z",
-    "finished_at": "2026-12-17T00:59:06Z",
+    "date": "2026-12-18",
+    "started_at": "2026-12-18T00:30:11Z",
+    "finished_at": "2026-12-18T00:58:58Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -17,7 +17,7 @@
       "coins_saved": 1,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 1,
+      "rows_saved": 0,
       "hacks_list": null,
       "unit": "series"
     },
@@ -50,7 +50,7 @@
       "coins_saved": 102,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2309,
+      "rows_saved": 2315,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -61,9 +61,20 @@
       "coins_saved": 84,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 341,
+      "rows_saved": 344,
       "hacks_list": "free",
       "unit": "coins"
+    },
+    {
+      "source": "ecb",
+      "label": "European Central Bank: euro reference rates (prices in euros and pounds)",
+      "status": "ok",
+      "coins_saved": 2,
+      "coins_not_listed": 0,
+      "coins_failed": 0,
+      "rows_saved": 14320,
+      "hacks_list": null,
+      "unit": "series"
     },
     {
       "source": "engine",
@@ -83,7 +94,7 @@
       "coins_saved": 101,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 2159,
+      "rows_saved": 256,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -94,7 +105,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 462,
+      "rows_saved": 10,
       "hacks_list": null,
       "unit": "series"
     },
@@ -127,7 +138,7 @@
       "coins_saved": 23,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 47,
+      "rows_saved": 67,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -149,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 42,
+      "rows_saved": 68,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -160,12 +171,16 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 3,
+      "rows_saved": 5,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-18",
+      "status": "ok"
+    },
     {
       "date": "2026-12-17",
       "status": "ok"
@@ -216,10 +231,6 @@
     },
     {
       "date": "2026-12-05",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-04",
       "status": "ok"
     }
   ]
