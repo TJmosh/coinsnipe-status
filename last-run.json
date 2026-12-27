@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-26T01:06:03Z",
+  "updated_at": "2026-12-27T01:06:12Z",
   "last_run": {
-    "date": "2026-12-26",
-    "started_at": "2026-12-26T00:30:10Z",
-    "finished_at": "2026-12-26T01:06:01Z",
-    "status": "ok",
+    "date": "2026-12-27",
+    "started_at": "2026-12-27T00:30:10Z",
+    "finished_at": "2026-12-27T01:06:10Z",
+    "status": "failed",
     "code_update_failed": false
   },
   "sources": [
@@ -50,7 +50,7 @@
       "coins_saved": 103,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2317,
+      "rows_saved": 2325,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -61,7 +61,7 @@
       "coins_saved": 85,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 346,
+      "rows_saved": 340,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -127,7 +127,7 @@
       "coins_saved": 115,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 5099,
+      "rows_saved": 5107,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -138,14 +138,14 @@
       "coins_saved": 41,
       "coins_not_listed": 0,
       "coins_failed": 1,
-      "rows_saved": 105,
+      "rows_saved": 40,
       "hacks_list": null,
       "unit": "sources"
     },
     {
       "source": "publish",
       "label": "The daily file, uploaded to the delivery network (Supabase Storage)",
-      "status": "ok",
+      "status": "failed",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -160,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 39,
+      "rows_saved": 56,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -177,6 +177,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-27",
+      "status": "failed"
+    },
     {
       "date": "2026-12-26",
       "status": "ok"
@@ -227,10 +231,6 @@
     },
     {
       "date": "2026-12-14",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-13",
       "status": "ok"
     }
   ]
