@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-27T01:06:12Z",
+  "updated_at": "2026-12-28T03:09:09Z",
   "last_run": {
-    "date": "2026-12-27",
-    "started_at": "2026-12-27T00:30:10Z",
-    "finished_at": "2026-12-27T01:06:10Z",
+    "date": "2026-12-28",
+    "started_at": "2026-12-28T00:30:10Z",
+    "finished_at": "2026-12-28T03:09:07Z",
     "status": "failed",
     "code_update_failed": false
   },
@@ -50,18 +50,18 @@
       "coins_saved": 103,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2325,
+      "rows_saved": 2317,
       "hacks_list": null,
       "unit": "coins"
     },
     {
       "source": "defillama",
       "label": "DefiLlama",
-      "status": "ok",
-      "coins_saved": 85,
+      "status": "failed",
+      "coins_saved": 68,
       "coins_not_listed": 18,
-      "coins_failed": 0,
-      "rows_saved": 340,
+      "coins_failed": 17,
+      "rows_saved": 321,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -135,17 +135,17 @@
       "source": "news",
       "label": "News and videos: the vetted sources' headlines and links",
       "status": "ok",
-      "coins_saved": 41,
+      "coins_saved": 35,
       "coins_not_listed": 0,
-      "coins_failed": 1,
-      "rows_saved": 40,
+      "coins_failed": 7,
+      "rows_saved": 37,
       "hacks_list": null,
       "unit": "sources"
     },
     {
       "source": "publish",
       "label": "The daily file, uploaded to the delivery network (Supabase Storage)",
-      "status": "failed",
+      "status": "ok",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -160,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 56,
+      "rows_saved": 41,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -177,6 +177,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-28",
+      "status": "failed"
+    },
     {
       "date": "2026-12-27",
       "status": "failed"
@@ -227,10 +231,6 @@
     },
     {
       "date": "2026-12-15",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-14",
       "status": "ok"
     }
   ]
