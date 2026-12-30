@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-29T01:01:34Z",
+  "updated_at": "2026-12-30T01:01:41Z",
   "last_run": {
-    "date": "2026-12-29",
-    "started_at": "2026-12-29T00:30:10Z",
-    "finished_at": "2026-12-29T01:01:32Z",
+    "date": "2026-12-30",
+    "started_at": "2026-12-30T00:30:10Z",
+    "finished_at": "2026-12-30T01:01:39Z",
     "status": "ok",
     "code_update_failed": false
   },
@@ -28,7 +28,7 @@
       "coins_saved": 88,
       "coins_not_listed": 15,
       "coins_failed": 0,
-      "rows_saved": 636,
+      "rows_saved": 634,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -50,7 +50,7 @@
       "coins_saved": 103,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2333,
+      "rows_saved": 2324,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -61,7 +61,7 @@
       "coins_saved": 85,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 582,
+      "rows_saved": 359,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -105,7 +105,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 19,
+      "rows_saved": 10,
       "hacks_list": null,
       "unit": "series"
     },
@@ -127,7 +127,7 @@
       "coins_saved": 115,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 5108,
+      "rows_saved": 5113,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -138,7 +138,7 @@
       "coins_saved": 41,
       "coins_not_listed": 0,
       "coins_failed": 1,
-      "rows_saved": 70,
+      "rows_saved": 85,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -160,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 40,
+      "rows_saved": 44,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -171,12 +171,16 @@
       "coins_saved": 4,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 3,
+      "rows_saved": 4,
       "hacks_list": null,
       "unit": "series"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-30",
+      "status": "ok"
+    },
     {
       "date": "2026-12-29",
       "status": "ok"
@@ -227,10 +231,6 @@
     },
     {
       "date": "2026-12-17",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-16",
       "status": "ok"
     }
   ]
