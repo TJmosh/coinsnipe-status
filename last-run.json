@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-30T01:01:41Z",
+  "updated_at": "2026-12-31T01:02:34Z",
   "last_run": {
-    "date": "2026-12-30",
-    "started_at": "2026-12-30T00:30:10Z",
-    "finished_at": "2026-12-30T01:01:39Z",
-    "status": "ok",
+    "date": "2026-12-31",
+    "started_at": "2026-12-31T00:30:10Z",
+    "finished_at": "2026-12-31T01:02:32Z",
+    "status": "failed",
     "code_update_failed": false
   },
   "sources": [
@@ -25,10 +25,10 @@
       "source": "binance_derivatives",
       "label": "Binance funding and open interest",
       "status": "ok",
-      "coins_saved": 88,
+      "coins_saved": 89,
       "coins_not_listed": 15,
       "coins_failed": 0,
-      "rows_saved": 634,
+      "rows_saved": 4900,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -47,10 +47,10 @@
       "source": "coingecko",
       "label": "CoinGecko Demo",
       "status": "ok",
-      "coins_saved": 103,
+      "coins_saved": 104,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2324,
+      "rows_saved": 2733,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -58,10 +58,10 @@
       "source": "defillama",
       "label": "DefiLlama",
       "status": "ok",
-      "coins_saved": 85,
+      "coins_saved": 86,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 359,
+      "rows_saved": 1745,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -79,7 +79,7 @@
     {
       "source": "engine",
       "label": "The engine's daily dry run (reads, signals, the bundle)",
-      "status": "ok",
+      "status": "failed",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -91,10 +91,10 @@
       "source": "exchange_prices",
       "label": "Exchange daily prices (Binance, Coinbase, OKX, Gate)",
       "status": "ok",
-      "coins_saved": 102,
+      "coins_saved": 103,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 258,
+      "rows_saved": 960,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -105,7 +105,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 10,
+      "rows_saved": 1005,
       "hacks_list": null,
       "unit": "series"
     },
@@ -113,10 +113,10 @@
       "source": "github",
       "label": "GitHub developer activity",
       "status": "ok",
-      "coins_saved": 82,
+      "coins_saved": 83,
       "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 405,
+      "rows_saved": 418,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -124,10 +124,10 @@
       "source": "inputs",
       "label": "The model's inputs (worked out from the data above)",
       "status": "ok",
-      "coins_saved": 115,
+      "coins_saved": 116,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 5113,
+      "rows_saved": 5476,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -138,14 +138,14 @@
       "coins_saved": 41,
       "coins_not_listed": 0,
       "coins_failed": 1,
-      "rows_saved": 85,
+      "rows_saved": 91,
       "hacks_list": null,
       "unit": "sources"
     },
     {
       "source": "publish",
       "label": "The daily file, uploaded to the delivery network (Supabase Storage)",
-      "status": "ok",
+      "status": "skipped",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -160,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 44,
+      "rows_saved": 43,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -177,6 +177,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-31",
+      "status": "failed"
+    },
     {
       "date": "2026-12-30",
       "status": "ok"
@@ -227,10 +231,6 @@
     },
     {
       "date": "2026-12-18",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-17",
       "status": "ok"
     }
   ]
