@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "about": "When the CoinSnipe nightly job last ran, and whether it finished. Run times, and per data source only green or red and counts of coins and numbers saved; no market numbers. Times are UTC; the job starts at 00:30 UTC.",
-  "updated_at": "2026-12-31T01:02:34Z",
+  "updated_at": "2027-01-01T01:08:37Z",
   "last_run": {
-    "date": "2026-12-31",
-    "started_at": "2026-12-31T00:30:10Z",
-    "finished_at": "2026-12-31T01:02:32Z",
-    "status": "failed",
+    "date": "2027-01-01",
+    "started_at": "2027-01-01T00:30:11Z",
+    "finished_at": "2027-01-01T01:08:35Z",
+    "status": "ok",
     "code_update_failed": false
   },
   "sources": [
@@ -28,7 +28,7 @@
       "coins_saved": 89,
       "coins_not_listed": 15,
       "coins_failed": 0,
-      "rows_saved": 4900,
+      "rows_saved": 645,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -39,7 +39,7 @@
       "coins_saved": 8,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 8,
+      "rows_saved": 353,
       "hacks_list": null,
       "unit": "series"
     },
@@ -50,7 +50,7 @@
       "coins_saved": 104,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 2733,
+      "rows_saved": 2339,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -61,7 +61,7 @@
       "coins_saved": 86,
       "coins_not_listed": 18,
       "coins_failed": 0,
-      "rows_saved": 1745,
+      "rows_saved": 348,
       "hacks_list": "free",
       "unit": "coins"
     },
@@ -79,7 +79,7 @@
     {
       "source": "engine",
       "label": "The engine's daily dry run (reads, signals, the bundle)",
-      "status": "failed",
+      "status": "ok",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -94,7 +94,7 @@
       "coins_saved": 103,
       "coins_not_listed": 1,
       "coins_failed": 0,
-      "rows_saved": 960,
+      "rows_saved": 962,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -105,7 +105,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 1005,
+      "rows_saved": 11,
       "hacks_list": null,
       "unit": "series"
     },
@@ -116,7 +116,7 @@
       "coins_saved": 83,
       "coins_not_listed": 21,
       "coins_failed": 0,
-      "rows_saved": 418,
+      "rows_saved": 492,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -127,7 +127,7 @@
       "coins_saved": 116,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 5476,
+      "rows_saved": 5157,
       "hacks_list": null,
       "unit": "coins"
     },
@@ -138,14 +138,14 @@
       "coins_saved": 41,
       "coins_not_listed": 0,
       "coins_failed": 1,
-      "rows_saved": 91,
+      "rows_saved": 65,
       "hacks_list": null,
       "unit": "sources"
     },
     {
       "source": "publish",
       "label": "The daily file, uploaded to the delivery network (Supabase Storage)",
-      "status": "skipped",
+      "status": "ok",
       "coins_saved": 0,
       "coins_not_listed": 0,
       "coins_failed": 0,
@@ -160,7 +160,7 @@
       "coins_saved": 20,
       "coins_not_listed": 0,
       "coins_failed": 0,
-      "rows_saved": 43,
+      "rows_saved": 47,
       "hacks_list": null,
       "unit": "sources"
     },
@@ -177,6 +177,10 @@
     }
   ],
   "recent": [
+    {
+      "date": "2027-01-01",
+      "status": "ok"
+    },
     {
       "date": "2026-12-31",
       "status": "failed"
@@ -227,10 +231,6 @@
     },
     {
       "date": "2026-12-19",
-      "status": "ok"
-    },
-    {
-      "date": "2026-12-18",
       "status": "ok"
     }
   ]
